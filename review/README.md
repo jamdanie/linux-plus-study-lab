@@ -1007,3 +1007,65 @@ B. A name can remain unchanged after a failure.
 C. The expected working member count and completed recovery address the alert.
 
 </details>
+
+## Memory review
+
+**Which field estimates headroom for a new application?**
+
+- A. MemFree
+- B. MemAvailable
+- C. SwapTotal
+
+<details><summary>Check answer</summary>
+
+B. MemAvailable. MemFree counts unused RAM. MemAvailable estimates usable headroom. SwapTotal measures configured swap capacity.
+
+</details>
+
+**Which measure describes resident pages for one process?**
+
+- A. RSS
+- B. SwapFree
+- C. MemTotal
+
+<details><summary>Check answer</summary>
+
+A. RSS. RSS measures resident process memory. SwapFree measures unused swap and MemTotal describes usable physical memory across the system.
+
+</details>
+
+**Which readings show recent swap traffic?**
+
+- A. Installed DIMM count
+- B. Swap capacity
+- C. Interval si and so in vmstat
+
+<details><summary>Check answer</summary>
+
+C. Interval si and so in vmstat. Interval counters show page transfers. Module count and swap capacity describe resources.
+
+</details>
+
+**After a RAM upgrade, which comparison tests visible capacity?**
+
+- A. MemTotal on the same server before and after
+- B. MemFree on a different VM
+- C. RSS of one editor
+
+<details><summary>Check answer</summary>
+
+A. MemTotal on the same server before and after. MemTotal compares kernel-visible capacity. Another VM and a single process measure different things.
+
+</details>
+
+**Which pattern warrants investigating a possible leak?**
+
+- A. One temporary peak
+- B. Idle RSS keeps climbing after comparable jobs
+- C. Cache grows during a file read
+
+<details><summary>Check answer</summary>
+
+B. Idle RSS keeps climbing after comparable jobs. A rising baseline warrants more investigation. A temporary peak and file caching can both occur during ordinary work.
+
+</details>
