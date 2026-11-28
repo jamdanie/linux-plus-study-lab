@@ -33,3 +33,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Which drive failed?
 
 [Play Drive desk](drive-desk.md) when you want to decide whether a storage ticket can close. Three rounds cover a degraded mirror, two failures in a four-bay layout, and a report overwrite.
+
+## Take the memory desk
+
+[Play three memory tickets](memory-desk.md). Choose when to investigate low free RAM, swap activity, or a growing process. Score the observations you used to make each decision.
