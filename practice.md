@@ -81,3 +81,7 @@ Start with [How DNS Works](https://dnsimple.com/comics/how-dns-works/) and trace
 ## Practice a drive ticket
 
 Start with [four bays on screen](visual/four-bays.md) if you have five minutes. For a portfolio sample, use the [hardware handoff](visual/drive-handoff.md) to pair a drawing or a paid Steam scenario with Linux evidence. The [mirror lab](labs/mirror-status.md) also works in a free Ubuntu terminal using ordinary text files.
+
+## Watch memory change
+
+[Start a small Python process](labs/memory-pulse.md) and measure what it uses. For a visual hardware exercise, [compare installed RAM with kernel-visible capacity](visual/memory-handoff.md) using a free sketch or an optional paid Steam simulation.
