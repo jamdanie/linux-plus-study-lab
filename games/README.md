@@ -37,3 +37,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Take the memory desk
 
 [Play three memory tickets](memory-desk.md). Choose when to investigate low free RAM, swap activity, or a growing process. Score the observations you used to make each decision.
+
+## Play the package desk
+
+[Count the missing packages](../visual/package-map.md) before taking [three inventory and installation tickets](package-desk.md). Both activities work directly on GitHub.
