@@ -1069,3 +1069,65 @@ A. MemTotal on the same server before and after. MemTotal compares kernel-visibl
 B. Idle RSS keeps climbing after comparable jobs. A rising baseline warrants more investigation. A temporary peak and file caching can both occur during ordinary work.
 
 </details>
+
+## Package review
+
+**Which value belongs in an inventory of software on this VM?**
+
+- A. Installed version
+- B. Candidate version
+- C. Repository name
+
+<details><summary>Check answer</summary>
+
+A. Installed version. Installed records current local state. Candidate predicts a selection, and a repository names a source.
+
+</details>
+
+**Which action previews installing tree?**
+
+- A. apt update
+- B. apt-get -s install tree
+- C. dpkg-query -L tree
+
+<details><summary>Check answer</summary>
+
+B. apt-get -s install tree. The simulation resolves a proposed transaction. Update refreshes metadata. The dpkg listing shows recorded paths.
+
+</details>
+
+**Which query maps a recorded path to its package?**
+
+- A. apt-cache policy
+- B. command -v
+- C. dpkg-query -S
+
+<details><summary>Check answer</summary>
+
+C. dpkg-query -S. The ownership search matches a path. Policy shows version selection, while command lookup asks the shell.
+
+</details>
+
+**Two packages need the same already-installed compatible library. How many new copies of that library are needed?**
+
+- A. Zero
+- B. One per dependency edge
+- C. Two
+
+<details><summary>Check answer</summary>
+
+A. Zero. The installed library satisfies both requirements. Counting arrows as installations double-counts shared dependencies.
+
+</details>
+
+**A repository page lists a utility. Which question still needs local evidence?**
+
+- A. What distribution is the page for?
+- B. Is this version installed on my VM?
+- C. What name appears on the page?
+
+<details><summary>Check answer</summary>
+
+B. Is this version installed on my VM?. A repository describes available software. Local package records establish installed state. The page identifies its distribution and package name.
+
+</details>
