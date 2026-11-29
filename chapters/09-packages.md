@@ -13,7 +13,7 @@ A rack technician wants to add a monitoring tool to an Ubuntu VM. Before changin
 
 On Ubuntu and Debian, dpkg tracks local package state. APT uses repository metadata to choose versions and resolve dependencies. Running `apt update` refreshes the index. Applying available package upgrades is a separate operation.
 
-1. [Find the owner of a command](../labs/package-owner.md).
+1. [Find the owner of a command](../labs/trace-dpkg-query.md).
 2. [Preview an installation](../labs/package-preview.md).
 3. [Solve the dependency puzzle](../visual/package-map.md) and [close three package tickets](../games/package-desk.md).
 
