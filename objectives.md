@@ -23,7 +23,7 @@ Use the [same-subnet packet walk](visual/packet-walk.md) to practice reading nei
 | Objective | What you can demonstrate |
 | --- | --- |
 | 1.5 · Shell operations | [Group and count repeating labels](visual/pipeline-puzzle.md). |
-| 2.4 · Software management | [Look up a package's installation status and file ownership](labs/package-owner.md). |
+| 2.4 · Software management | [Look up a package's installation status and file ownership](labs/trace-dpkg-query.md). |
 | 4.3 · Python basics | [Filter a list of rack asset records](labs/python-inventory.md). |
 | 5.1 · Monitoring | [Calculate an interval rate from cumulative counters](labs/counter-delta.md). |
 
@@ -69,3 +69,7 @@ For XK0-006 objective 1.3, [identify disks, partitions and mounted filesystems](
 ## Memory troubleshooting
 
 For XK0-006 objective 5.2, practice investigating a suspected memory leak. [Measure a controlled allocation](labs/memory-pulse.md), then [decide which observations justify investigating a leak](games/memory-desk.md). A growing process is a starting clue. Repeated measurements under comparable conditions help narrow the cause.
+
+## Software management
+
+For XK0-006 objective 2.4, [identify a package owner](labs/trace-dpkg-query.md), [inspect candidate and installed versions](labs/package-preview.md), and [trace dependency relationships](visual/package-map.md). These exercises use the Debian and Ubuntu toolchain.
