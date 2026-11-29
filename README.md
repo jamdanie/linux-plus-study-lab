@@ -50,7 +50,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | --- | --- | --- |
 | Investigate a slow rack | [Shared uplink diagram](visual/rack-capacity.md) · [Read counter changes](labs/counter-delta.md) | [Close the night-shift ticket](review/night-shift.md) |
 | Count recurring alerts | [Pipeline puzzle](visual/pipeline-puzzle.md) | [Review cards](review/README.md#night-shift-checkpoint) |
-| Identify what's installed | [Ubuntu package lookup](labs/package-owner.md) · [Python inventory](labs/python-inventory.md) | Explain the difference between a software package and an asset record. |
+| Identify what's installed | [Ubuntu package lookup](labs/trace-dpkg-query.md) · [Python inventory](labs/python-inventory.md) | Explain the difference between a software package and an asset record. |
 
 ## Read the book
 
@@ -64,6 +64,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [6. When should the rack report run?](chapters/06-scheduling.md) | Predict the next run and trace a missing inventory record. |
 | [7. The report opens, but one drive is missing](chapters/07-disk-arrays.md) | Read a degraded mirror and predict which bays can fail together. |
 | [8. Is the server out of RAM?](chapters/08-memory.md) | Measure one process and decide whether a memory alert needs action. |
+| [9. Where did this command come from?](chapters/09-packages.md) | Find a package owner and preview an install before changing a VM. |
 
 [Free browser terminals, videos, and optional Steam games](practice.md)
 
