@@ -85,3 +85,7 @@ Start with [four bays on screen](visual/four-bays.md) if you have five minutes. 
 ## Watch memory change
 
 [Start a small Python process](labs/memory-pulse.md) and measure what it uses. For a visual hardware exercise, [compare installed RAM with kernel-visible capacity](visual/memory-handoff.md) using a free sketch or an optional paid Steam simulation.
+
+## Explore software dependencies
+
+[Follow a dependency on Debian’s package site](visual/package-map.md), then [preview a transaction in Ubuntu](labs/package-preview.md). For a portfolio entry, [document the diagnostic tool used in a rack handoff](visual/software-handoff.md).
