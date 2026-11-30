@@ -73,3 +73,7 @@ For XK0-006 objective 5.2, practice investigating a suspected memory leak. [Meas
 ## Software management
 
 For XK0-006 objective 2.4, [identify a package owner](labs/trace-dpkg-query.md), [inspect candidate and installed versions](labs/package-preview.md), and [trace dependency relationships](visual/package-map.md). These exercises use the Debian and Ubuntu toolchain.
+
+## Validate a recovery point
+
+For XK0-006 objective 1.6, [restore a full and incremental archive into an empty directory](labs/rack-restore-chain.md) and verify the resulting inventory. The [backup timeline](visual/restore-calendar.md) adds practice choosing which sets to stage.
