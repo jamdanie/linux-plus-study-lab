@@ -41,3 +41,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Play the package desk
 
 [Count the missing packages](../visual/package-map.md) before taking [three inventory and installation tickets](package-desk.md). Both activities work directly on GitHub.
+
+## Work the recovery desk
+
+[Choose a restore point and verify a cable record](recovery-desk.md). For a timed follow-up, [score the recovery against two service targets](../labs/restore-clock.md).
