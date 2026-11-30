@@ -1131,3 +1131,65 @@ A. Zero. The installed library satisfies both requirements. Counting arrows as i
 B. Is this version installed on my VM?. A repository describes available software. Local package records establish installed state. The page identifies its distribution and package name.
 
 </details>
+
+## Restore point review
+
+**Which sets restore a Friday differential?**
+
+- A. Friday differential only
+- B. Matching full and Friday differential
+- C. All earlier differentials
+
+<details><summary>Check answer</summary>
+
+B. Matching full and Friday differential. The full supplies unchanged data. Friday supplies changes since that baseline. Earlier differentials are unnecessary.
+
+</details>
+
+**A full is followed by I1, I2 and I3. Which sets recover the complete I3 point?**
+
+- A. Full and I3
+- B. I1 through I3 only
+- C. Full, I1, I2 and I3
+
+<details><summary>Check answer</summary>
+
+C. Full, I1, I2 and I3. Each incremental depends on the preceding state. Skipping earlier changes or the baseline can omit required data.
+
+</details>
+
+**The service returns 18 minutes after an outage. Which target measures this interval?**
+
+- A. RTO
+- B. RPO
+- C. Backup retention
+
+<details><summary>Check answer</summary>
+
+A. RTO. RTO concerns downtime. RPO concerns lost work measured in time. Retention governs how long copies are kept.
+
+</details>
+
+**Which evidence verifies a requested port assignment was recovered?**
+
+- A. Archive size
+- B. Successful extraction alone
+- C. Restored record matches the expected rack and port
+
+<details><summary>Check answer</summary>
+
+C. Restored record matches the expected rack and port. Size and exit status do not establish the content of that record. Reading and comparing it tests the user’s request.
+
+</details>
+
+**A backup completed after a mistaken overwrite. Which point should you investigate first?**
+
+- A. Newest copy regardless of content
+- B. Latest known-good copy before the overwrite
+- C. Oldest copy available
+
+<details><summary>Check answer</summary>
+
+B. Latest known-good copy before the overwrite. The newest copy may preserve the mistake. The oldest may discard avoidable work. A verified pre-change point addresses both concerns.
+
+</details>
