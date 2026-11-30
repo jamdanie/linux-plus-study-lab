@@ -43,3 +43,7 @@ Run `findmnt --target restored` and `df -i restored` from your archive lab direc
 ## Check what a volume backup actually captured
 
 A restored archive contains reports/handoff. Before claiming a successful volume recovery, identify the volume that was attached when the archive was made and read back the expected report from the restore location. If a job archived an unmounted directory, the archive can open normally while omitting the intended dataset. Compare this with the [original mount evidence](../fixtures/container-shift/before.json).
+
+## Recover a later change
+
+Once you can restore one archive, [recover a changed port assignment](rack-restore-chain.md). Read the port after each extraction and verify that an unchanged rack label survives both steps.
