@@ -89,3 +89,7 @@ Start with [four bays on screen](visual/four-bays.md) if you have five minutes. 
 ## Explore software dependencies
 
 [Follow a dependency on Debian’s package site](visual/package-map.md), then [preview a transaction in Ubuntu](labs/package-preview.md). For a portfolio entry, [document the diagnostic tool used in a rack handoff](visual/software-handoff.md).
+
+## Restore a cable record
+
+Start with the [free backup timeline](visual/restore-calendar.md), then run the [GNU tar lab](labs/rack-restore-chain.md) in the Ubuntu playground. The [portfolio exercise](visual/restore-handoff.md) pairs a restore with a free rack drawing or a cable observed in the paid Steam simulator.
