@@ -65,6 +65,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [7. The report opens, but one drive is missing](chapters/07-disk-arrays.md) | Read a degraded mirror and predict which bays can fail together. |
 | [8. Is the server out of RAM?](chapters/08-memory.md) | Measure one process and decide whether a memory alert needs action. |
 | [9. Where did this command come from?](chapters/09-packages.md) | Find a package owner and preview an install before changing a VM. |
+| [10. Which inventory do we restore?](chapters/10-restore-points.md) | Select backup sets, restore a cable record, and verify the recovered version. |
 
 [Free browser terminals, videos, and optional Steam games](practice.md)
 
