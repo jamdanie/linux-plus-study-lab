@@ -45,3 +45,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Work the recovery desk
 
 [Choose a restore point and verify a cable record](recovery-desk.md). For a timed follow-up, [score the recovery against two service targets](../labs/restore-clock.md).
+
+## Count ports by rack
+
+[Play the census shift](port-census.md). Trace a duplicate count, identify a misleading note and decide what the ticket can say about physical cabling.
