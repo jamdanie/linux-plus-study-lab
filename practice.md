@@ -93,3 +93,7 @@ Start with [four bays on screen](visual/four-bays.md) if you have five minutes. 
 ## Restore a cable record
 
 Start with the [free backup timeline](visual/restore-calendar.md), then run the [GNU tar lab](labs/rack-restore-chain.md) in the Ubuntu playground. The [portfolio exercise](visual/restore-handoff.md) pairs a restore with a free rack drawing or a cable observed in the paid Steam simulator.
+
+## Build a port report
+
+Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu) and run the [six-port census](labs/port-census.md). For visual practice, [survey a rack](visual/port-survey-handoff.md) and compare what a cable observation establishes with what the inventory records.
