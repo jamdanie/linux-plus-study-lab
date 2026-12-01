@@ -1193,3 +1193,65 @@ C. Restored record matches the expected rack and port. Size and exit status do n
 B. Latest known-good copy before the overwrite. The newest copy may preserve the mistake. The oldest may discard avoidable work. A verified pre-change point addresses both concerns.
 
 </details>
+
+## Port census review
+
+**Which command counts consecutive identical lines?**
+
+- A. uniq -c
+- B. sort -u
+- C. wc -l
+
+<details><summary>Check answer</summary>
+
+A. uniq -c. uniq -c counts each run. sort -u discards repeats. wc -l counts newline characters across the stream.
+
+</details>
+
+**Which field holds state in rack,port,state?**
+
+- A. First
+- B. Second
+- C. Third
+
+<details><summary>Check answer</summary>
+
+C. Third. Rack identifies the enclosure, port identifies the connection and the third field describes state.
+
+</details>
+
+**Which step puts a count of 12 before a count of 3?**
+
+- A. sort -u
+- B. sort -nr
+- C. uniq
+
+<details><summary>Check answer</summary>
+
+B. sort -nr. Numeric reverse sort ranks the larger count first. Unique sorting and adjacent duplicate removal do not rank counts.
+
+</details>
+
+**Which command saves a report while also displaying it?**
+
+- A. tee counts.txt
+- B. wc -l
+- C. cut -d, -f1
+
+<details><summary>Check answer</summary>
+
+A. tee counts.txt. tee copies the stream to the file and standard output. wc counts and cut selects fields.
+
+</details>
+
+**Two ports are marked down. Which conclusion follows?**
+
+- A. Two cables failed
+- B. Two switches failed
+- C. Two records have the down state
+
+<details><summary>Check answer</summary>
+
+C. Two records have the down state. The report counts recorded states. Determining a cable or switch fault requires separate evidence.
+
+</details>
