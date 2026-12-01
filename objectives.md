@@ -77,3 +77,7 @@ For XK0-006 objective 2.4, [identify a package owner](labs/trace-dpkg-query.md),
 ## Validate a recovery point
 
 For XK0-006 objective 1.6, [restore a full and incremental archive into an empty directory](labs/rack-restore-chain.md) and verify the resulting inventory. The [backup timeline](visual/restore-calendar.md) adds practice choosing which sets to stage.
+
+## Shell pipelines
+
+For XK0-006 objective 1.5, [filter structured text and pass results between commands](labs/port-census.md). Explain what each stage contributes, then [diagnose a whole-line match that selected an up port](labs/port-field-check.md).
