@@ -1,0 +1,7 @@
+rack,port,state
+R07,7,up
+R08,2,down
+R07,12,down
+R09,1,up
+R08,5,down
+R07,9,up
