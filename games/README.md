@@ -49,3 +49,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Count ports by rack
 
 [Play the census shift](port-census.md). Trace a duplicate count, identify a misleading note and decide what the ticket can say about physical cabling.
+
+## Take the route desk
+
+[Play three first-hop tickets](route-choice.md). Decide between a connected route, a more specific gateway and a default, then identify what a local route lookup proves.
