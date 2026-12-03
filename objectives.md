@@ -81,3 +81,7 @@ For XK0-006 objective 1.6, [restore a full and incremental archive into an empty
 ## Shell pipelines
 
 For XK0-006 objective 1.5, [filter structured text and pass results between commands](labs/port-census.md). Explain what each stage contributes, then [diagnose a whole-line match that selected an up port](labs/port-field-check.md).
+
+## Select a route
+
+For XK0-006 network troubleshooting objective 5.3, [interpret a routing table](visual/route-choice.md) and [inspect the kernel decision for one destination](labs/route-lookup.md). Explain what further evidence would confirm delivery.
