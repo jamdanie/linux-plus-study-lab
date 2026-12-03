@@ -1,0 +1,4 @@
+default via 192.0.2.1 dev eth0 metric 100
+192.0.2.0/24 dev eth0 scope link src 192.0.2.10
+198.51.100.0/24 via 192.0.2.2 dev eth0 metric 50
+198.51.100.128/25 via 192.0.2.3 dev eth0 metric 200
