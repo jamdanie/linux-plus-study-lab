@@ -1255,3 +1255,53 @@ A. tee counts.txt. tee copies the stream to the file and standard output. wc cou
 C. Two records have the down state. The report counts recorded states. Determining a cable or switch fault requires separate evidence.
 
 </details>
+
+## Route choice review
+
+**What wins for 198.51.100.140 when matching /24 and upper /25 routes share a table?**
+
+- A. The /24
+- B. The /25
+- C. The default route
+
+<details><summary>Check answer</summary>
+
+B. The /25. The /25 matches more leading bits. The /24 and /0 also match but are less specific.
+
+</details>
+
+**Which command asks for a route decision for one IPv4 destination?**
+
+- A. ip -4 route get
+- B. ip link show
+- C. ip neigh show
+
+<details><summary>Check answer</summary>
+
+A. ip -4 route get. Route get resolves a destination. Link lists interfaces and neigh shows neighbor mappings.
+
+</details>
+
+**What does via identify in an IPv4 route?**
+
+- A. Source address
+- B. Switch port label
+- C. Next-hop router
+
+<details><summary>Check answer</summary>
+
+C. Next-hop router. Via names the gateway. Src can name a source address. A physical switch port label requires other evidence.
+
+</details>
+
+**A lookup succeeds. What is established?**
+
+- A. The application accepted the report
+- B. Linux selected a route
+- C. The cable passed a physical test
+
+<details><summary>Check answer</summary>
+
+B. Linux selected a route. A local decision establishes the route. Application receipt and physical cable condition require separate checks.
+
+</details>
