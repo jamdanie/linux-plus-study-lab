@@ -101,3 +101,7 @@ Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu)
 ## Follow the first hop
 
 [Predict which gateway wins](visual/route-choice.md), then [query a Linux practice VM](labs/route-lookup.md). To document the result, [pair a Packet Tracer or Steam cabling observation with your terminal capture](visual/route-handoff.md).
+
+## Trace a tagged frame
+
+[Follow the access and trunk paths](visual/vlan-frame.md), then [compare the Linux and switch records](labs/vlan-audit.md). For a recruiter sample, [document the two cable endpoints](visual/vlan-handoff.md) using Packet Tracer, the optional paid simulator or the free diagram.
