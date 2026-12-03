@@ -1,0 +1,21 @@
+# Find a chapter by keyword
+
+Use your browser’s Find command for a tool, symptom or term. Read the linked chapter for the first exercise.
+
+| Search terms | Chapter |
+| --- | --- |
+| absolute path, working directory, pwd | [Find your way around the terminal](chapters/01-terminal.md) |
+| log, grep, filtering | [Find the error inside a log](chapters/02-logs.md) |
+| filesystem, df, du | [Investigate a storage ticket](chapters/03-storage.md) |
+| process, PID, exit status | [Watch a process start and finish](chapters/04-processes.md) |
+| carrier, cable, interface | [Follow a cable to a Linux interface](chapters/05-interfaces.md) |
+| cron, timer, schedule | [When should the rack report run?](chapters/06-scheduling.md) |
+| RAID, mirror, degraded | [The report opens, but one drive is missing](chapters/07-disk-arrays.md) |
+| RAM, resident memory, swap | [Is the server out of RAM?](chapters/08-memory.md) |
+| package, APT, dependency | [Where did this command come from?](chapters/09-packages.md) |
+| backup, recovery point, restore | [Which inventory do we restore?](chapters/10-restore-points.md) |
+| awk, pipeline, uniq | [Which rack has the most ports marked down?](chapters/11-port-census.md) |
+| prefix, gateway, metric | [Which gateway gets the report?](chapters/12-route-choice.md) |
+| VLAN, trunk, access port, 802.1Q | [The cable is up. Where did VLAN 20 go?](chapters/13-vlan-ticket.md) |
+
+[Browse games](games/README.md) · [Review cards](review/README.md) · [Exam objectives](objectives.md)
