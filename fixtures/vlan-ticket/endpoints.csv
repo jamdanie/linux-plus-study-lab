@@ -1,0 +1,4 @@
+host,parent,tagged_vid,switch_port,allowed_tagged_vids
+collector,ens3,20,Gi0/1,10|30
+backup,ens4,30,Gi0/2,10|20|30
+monitor,ens5,2,Gi0/3,12|20
