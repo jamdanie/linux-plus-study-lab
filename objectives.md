@@ -85,3 +85,7 @@ For XK0-006 objective 1.5, [filter structured text and pass results between comm
 ## Select a route
 
 For XK0-006 network troubleshooting objective 5.3, [interpret a routing table](visual/route-choice.md) and [inspect the kernel decision for one destination](labs/route-lookup.md). Explain what further evidence would confirm delivery.
+
+## Troubleshoot a VLAN mismatch
+
+For XK0-006 objective 5.3, [read Linux VLAN detail](labs/vlan-inspection.md) and [compare configured IDs with trunk observations](labs/vlan-audit.md). Explain why a working physical link can coexist with a VLAN configuration fault.
