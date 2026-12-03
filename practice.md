@@ -97,3 +97,7 @@ Start with the [free backup timeline](visual/restore-calendar.md), then run the 
 ## Build a port report
 
 Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu) and run the [six-port census](labs/port-census.md). For visual practice, [survey a rack](visual/port-survey-handoff.md) and compare what a cable observation establishes with what the inventory records.
+
+## Follow the first hop
+
+[Predict which gateway wins](visual/route-choice.md), then [query a Linux practice VM](labs/route-lookup.md). To document the result, [pair a Packet Tracer or Steam cabling observation with your terminal capture](visual/route-handoff.md).
