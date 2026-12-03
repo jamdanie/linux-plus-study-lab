@@ -67,6 +67,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [9. Where did this command come from?](chapters/09-packages.md) | Find a package owner and preview an install before changing a VM. |
 | [10. Which inventory do we restore?](chapters/10-restore-points.md) | Select backup sets, restore a cable record, and verify the recovered version. |
 | [11. Which rack has the most ports marked down?](chapters/11-port-census.md) | Build a ranked report and check a misleading text match. |
+| [12. Which gateway gets the report?](chapters/12-route-choice.md) | Predict the first hop, then inspect a Linux route lookup. |
 
 [Free browser terminals, videos, and optional Steam games](practice.md)
 
