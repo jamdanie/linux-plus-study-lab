@@ -1305,3 +1305,53 @@ C. Next-hop router. Via names the gateway. Src can name a source address. A phys
 B. Linux selected a route. A local decision establishes the route. Application receipt and physical cable condition require separate checks.
 
 </details>
+
+## VLAN review
+
+**Which field establishes a Linux VLAN device’s configured tag?**
+
+- A. Its name suffix
+- B. The id in detailed VLAN output
+- C. The switch port label
+
+<details><summary>Check answer</summary>
+
+B. The id in detailed VLAN output. The id records the configuration. Names and physical labels can be chosen independently.
+
+</details>
+
+**A trunk permits tagged IDs 12 and 20. What happens to tagged VLAN 2 under this policy?**
+
+- A. It is permitted by 12
+- B. It is permitted by 20
+- C. It is outside the list
+
+<details><summary>Check answer</summary>
+
+C. It is outside the list. Compare complete VLAN IDs. Sharing a digit does not make two VLANs equal.
+
+</details>
+
+**What assigns ordinary untagged ingress traffic on an access port to VLAN 20?**
+
+- A. The switch access VLAN setting
+- B. A DNS query
+- C. A default route
+
+<details><summary>Check answer</summary>
+
+A. The switch access VLAN setting. The access VLAN classifies the frame. DNS resolves names and a default route selects an IP forwarding path.
+
+</details>
+
+**Which evidence confirms inventory delivery after a trunk repair?**
+
+- A. Carrier alone
+- B. A fresh report received by the collector
+- C. The interface name
+
+<details><summary>Check answer</summary>
+
+B. A fresh report received by the collector. Receipt tests the application outcome. Carrier and a device name alone leave delivery unverified.
+
+</details>
