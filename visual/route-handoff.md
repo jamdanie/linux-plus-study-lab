@@ -1,0 +1,5 @@
+# Show a recruiter where the first hop came from
+
+In Packet Tracer, use a topology you built with a PC, switch and router on the same LAN. Trace the PC cable to its switch port. Inspect the PC’s configured default gateway and identify the router interface with that address. For the optional paid [Data Center Simulator](https://store.steampowered.com/app/4535710/), use a rack scene to document the visible cable endpoints. If the gateway configuration is hidden, record it as unknown. The [free diagram](route-choice.md) supplies a complete alternative.
+
+In a separate Ubuntu terminal, run the [route lookup lab](../labs/route-lookup.md). Put the diagram or screenshot beside the terminal capture. Label the simulated switch port on the first image and the selected Linux interface and next hop on the second. Explain which observation would let another technician trace the physical cable, and which answers where Linux would send a packet. Record each environment’s actual addresses so the handoff makes clear which observations belong together.
