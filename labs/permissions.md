@@ -44,3 +44,7 @@ Predict the result of `chmod u-w handoff` after the 640 step above. Check with `
 ## Distinguish two file-creation failures
 
 A process reports “Permission denied” creating a file. The next ticket says “No space left on device.” Before changing any permission, record the exact error. For the first, check the process identity and write/search permissions on the parent directory. For the second, compare block and inode availability on that directory's filesystem. [Try the storage case](../review/inode-ticket.md).
+
+## Why does the next report have different permissions?
+
+After changing an existing note with chmod, [try the three-note experiment](mask-scope.md). It compares the mode of a new file with the mode of a file opened for append under the same mask.
