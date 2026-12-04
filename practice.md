@@ -105,3 +105,7 @@ Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu)
 ## Trace a tagged frame
 
 [Follow the access and trunk paths](visual/vlan-frame.md), then [compare the Linux and switch records](labs/vlan-audit.md). For a recruiter sample, [document the two cable endpoints](visual/vlan-handoff.md) using Packet Tracer, the optional paid simulator or the free diagram.
+
+## Create a shift note with predictable access
+
+[Cover the masked bits](visual/mask-board.md) on screen, then [compare three files in Bash](labs/mask-scope.md). For a portfolio exercise, [document a cable and inspect its note’s permissions](visual/mask-handoff.md).
