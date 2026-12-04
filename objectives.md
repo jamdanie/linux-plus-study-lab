@@ -89,3 +89,7 @@ For XK0-006 network troubleshooting objective 5.3, [interpret a routing table](v
 ## Troubleshoot a VLAN mismatch
 
 For XK0-006 objective 5.3, [read Linux VLAN detail](labs/vlan-inspection.md) and [compare configured IDs with trunk observations](labs/vlan-audit.md). Explain why a working physical link can coexist with a VLAN configuration fault.
+
+## File creation and access
+
+Extend XK0-006 objective 3.3 permissions practice by [reading file modes after creation](labs/mask-scope.md) and [testing which requested bits survive a mask](labs/mask-request.md).
