@@ -17,5 +17,6 @@ Use your browser’s Find command for a tool, symptom or term. Read the linked c
 | awk, pipeline, uniq | [Which rack has the most ports marked down?](chapters/11-port-census.md) |
 | prefix, gateway, metric | [Which gateway gets the report?](chapters/12-route-choice.md) |
 | VLAN, trunk, access port, 802.1Q | [The cable is up. Where did VLAN 20 go?](chapters/13-vlan-ticket.md) |
+| umask, chmod, file mode, directory search | [Who can read the next shift’s report?](chapters/14-creation-mask.md) |
 
 [Browse games](games/README.md) · [Review cards](review/README.md) · [Exam objectives](objectives.md)
