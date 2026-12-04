@@ -69,6 +69,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [11. Which rack has the most ports marked down?](chapters/11-port-census.md) | Build a ranked report and check a misleading text match. |
 | [12. Which gateway gets the report?](chapters/12-route-choice.md) | Predict the first hop, then inspect a Linux route lookup. |
 | [13. Where did VLAN 20 go?](chapters/13-vlan-ticket.md) | Compare a host tag with a trunk and trace the frame. |
+| [14. Who can read the next shift’s report?](chapters/14-creation-mask.md) | Predict permissions and compare new notes with an existing file. |
 
 [Find a chapter by keyword](topic-directory.md)
 
