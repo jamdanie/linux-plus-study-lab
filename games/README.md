@@ -57,3 +57,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Work the VLAN shift
 
 [Trace a tagged frame](../visual/vlan-frame.md), then [play three VLAN tickets](vlan-ticket.md). Score the decision and the field that supports it.
+
+## Play the permissions shift
+
+[Predict two modes visually](../visual/mask-board.md), then [work three access tickets](mask-shift.md). Check each decision against the actual request, mask or parent directory.
