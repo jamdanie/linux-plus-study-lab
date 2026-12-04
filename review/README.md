@@ -1355,3 +1355,65 @@ A. The switch access VLAN setting. The access VLAN classifies the frame. DNS res
 B. A fresh report received by the collector. Receipt tests the application outcome. Carrier and a device name alone leave delivery unverified.
 
 </details>
+
+## Creation mask review
+
+**Which mode normally results from a 666 request and a 027 mask?**
+
+- A. 640
+- B. 750
+- C. 600
+
+<details><summary>Check answer</summary>
+
+A. 640. Group read survives. The request lacks execute bits, ruling out 750. The mask leaves group read enabled, ruling out 600.
+
+</details>
+
+**A shell switches to 077 after creating a 644 file. What happens to its mode immediately?**
+
+- A. Becomes 600
+- B. Stays 644
+- C. Becomes 777
+
+<details><summary>Check answer</summary>
+
+B. Stays 644. The mask applies when creating objects. A preexisting file keeps its mode. Changing the mask grants no new bits.
+
+</details>
+
+**Which directory permission allows traversal by a known name?**
+
+- A. Read
+- B. Write
+- C. Search (execute)
+
+<details><summary>Check answer</summary>
+
+C. Search (execute). Read lists names, write helps modify directory entries, and search permits traversal.
+
+</details>
+
+**A program requests 600 with mask 022. What is the resulting mode without a default ACL?**
+
+- A. 644
+- B. 600
+- C. 622
+
+<details><summary>Check answer</summary>
+
+B. 600. The program requested owner access only. A mask cannot add group or other permissions.
+
+</details>
+
+**Where should you inspect the mask for a scheduled report?**
+
+- A. The creating process or its launch environment
+- B. Any unrelated login shell
+- C. The existing report’s name
+
+<details><summary>Check answer</summary>
+
+A. The creating process or its launch environment. The creator inherits its mask from its launch environment. Another shell and a filename do not establish that value.
+
+</details>
