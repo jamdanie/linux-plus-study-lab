@@ -72,6 +72,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [14. Who can read the next shift’s report?](chapters/14-creation-mask.md) | Predict permissions and compare new notes with an existing file. |
 | [15. Can we close the ticket?](chapters/15-uplink.md) | Find a hidden note and solve a rack mystery. |
 | [16. Why won’t the report open?](chapters/16-broken-report.md) | [Fix a broken link and earn four points](games/broken-report/README.md). |
+| [17. Which report can the next shift trust?](chapters/17-checksum.md) | [Find the approved copy in Checksum shift](games/checksum-shift/README.md). |
 
 [Play the missing uplink](games/missing-uplink/README.md) · [Free Linux games](games/free-terminal-games.md)
 
