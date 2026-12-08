@@ -97,3 +97,7 @@ Extend XK0-006 objective 3.3 permissions practice by [reading file modes after c
 ## Find a hidden instruction and isolate the right event
 
 For 2.1, [locate the hidden shift note](games/missing-uplink/README.md). For 1.5, [compare substring, word and field searches](labs/uplink-filter.md) and explain why their results differ.
+
+## Repair an inventory link
+
+For 2.1, [compare a copy and a symbolic link](labs/report-copy.md). For 3.3, [restore the approved report’s file mode](games/broken-report/README.md) and explain why parent directory access still matters.
