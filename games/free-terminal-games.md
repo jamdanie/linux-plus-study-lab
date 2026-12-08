@@ -8,3 +8,7 @@
 | Work through beginner levels using Secure Shell (SSH) | [OverTheWire Bandit](https://overthewire.org/wargames/bandit/) | Follow level 0’s connection instructions and practice listing files |
 
 For a short session, pick one game and keep a record of the command that helped you progress. For a public portfolio, use the supplied rack data to demonstrate that command and keep game credentials and level solutions private.
+
+## Ready to fix something?
+
+[The broken report](broken-report/README.md) checks the actual files you change. Try the [diagram round](../visual/report-pointer.md) first if you want to play on your phone.
