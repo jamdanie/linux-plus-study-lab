@@ -1417,3 +1417,53 @@ B. 600. The program requested owner access only. A mask cannot add group or othe
 A. The creating process or its launch environment. The creator inherits its mask from its launch environment. Another shell and a filename do not establish that value.
 
 </details>
+
+## Uplink review
+
+**Which command reveals .shift-note in handoff?**
+
+- A. ls handoff
+- B. ls -a handoff
+- C. pwd
+
+<details><summary>Check answer</summary>
+
+B. ls -a handoff. The -a option includes dotfiles. Ordinary ls omits them and pwd prints your location.
+
+</details>
+
+**R07 appears in a comment. Which check restricts the match to the rack column?**
+
+- A. Compare field two with R07
+- B. Search the entire line
+- C. Count all rows
+
+<details><summary>Check answer</summary>
+
+A. Compare field two with R07. The rack is field two in the training log. A line search includes comments and a count alone cannot identify the rack.
+
+</details>
+
+**What establishes that a new report arrived?**
+
+- A. Carrier returned
+- B. A port is marked active
+- C. A matching receipt event
+
+<details><summary>Check answer</summary>
+
+C. A matching receipt event. The receipt documents delivery. Carrier and inventory state describe other parts of the path.
+
+</details>
+
+**What does a leading dot do to a filename?**
+
+- A. Encrypts its contents
+- B. Hides it from ordinary ls output
+- C. Changes its owner
+
+<details><summary>Check answer</summary>
+
+B. Hides it from ordinary ls output. The dot affects listing conventions. Encryption and ownership are separate operations.
+
+</details>
