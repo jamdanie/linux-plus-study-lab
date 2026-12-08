@@ -12,3 +12,7 @@ For a short session, pick one game and keep a record of the command that helped 
 ## Ready to fix something?
 
 [The broken report](broken-report/README.md) checks the actual files you change. Try the [diagram round](../visual/report-pointer.md) first if you want to play on your phone.
+
+## Compare nearly identical reports
+
+[Play the browser round](../visual/digest-board.md) or [run the Bash checker](checksum-shift/README.md). The game generates all three practice files locally.
