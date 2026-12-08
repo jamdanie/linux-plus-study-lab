@@ -1,0 +1,5 @@
+rack,port,state
+R07,7,retired
+R70,12,active
+R07,17,active
+R07,12,spare
