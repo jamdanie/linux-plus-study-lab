@@ -117,3 +117,7 @@ Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu)
 ## Practice a broken shortcut
 
 [Watch the target disappear](labs/report-copy.md) in a free terminal. Then [repair the shift report](games/broken-report/README.md) and keep your before-and-after scores.
+
+## Verify a rack change
+
+[Find one invisible byte](labs/invisible-byte.md) in the Ubuntu playground, then [pair a cable drawing or Steam observation with a checksum test](visual/checksum-handoff.md).
