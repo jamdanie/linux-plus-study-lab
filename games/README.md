@@ -69,3 +69,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Repair the report after the cable move
 
 [The broken report](broken-report/README.md) picks up after the R07 mystery. Change a link and a file mode in a temporary directory. The Bash checker grades four conditions.
+
+## Verify the repaired report
+
+[Play Checksum shift](checksum-shift/README.md). Choose among three reports, preserve the originals and verify the staged copy for three points.
