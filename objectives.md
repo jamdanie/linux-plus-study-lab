@@ -101,3 +101,7 @@ For 2.1, [locate the hidden shift note](games/missing-uplink/README.md). For 1.5
 ## Repair an inventory link
 
 For 2.1, [compare a copy and a symbolic link](labs/report-copy.md). For 3.3, [restore the approved report’s file mode](games/broken-report/README.md) and explain why parent directory access still matters.
+
+## Integrity practice
+
+For XK0-006 objective 3.5, [identify a changed byte](labs/invisible-byte.md) and [verify a recovered report](games/checksum-shift/README.md). Explain how you obtained the expected digest.
