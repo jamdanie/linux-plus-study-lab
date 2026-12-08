@@ -109,3 +109,7 @@ Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu)
 ## Create a shift note with predictable access
 
 [Cover the masked bits](visual/mask-board.md) on screen, then [compare three files in Bash](labs/mask-scope.md). For a portfolio exercise, [document a cable and inspect its note’s permissions](visual/mask-handoff.md).
+
+## Play without installing a game
+
+[Choose a free game](games/free-terminal-games.md) or [start the rack mystery on GitHub](games/missing-uplink/README.md). For real command practice, repeat the [three-filter experiment](labs/uplink-filter.md) in a browser terminal.
