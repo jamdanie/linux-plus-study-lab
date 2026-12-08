@@ -71,6 +71,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [13. Where did VLAN 20 go?](chapters/13-vlan-ticket.md) | Compare a host tag with a trunk and trace the frame. |
 | [14. Who can read the next shift’s report?](chapters/14-creation-mask.md) | Predict permissions and compare new notes with an existing file. |
 | [15. Can we close the ticket?](chapters/15-uplink.md) | Find a hidden note and solve a rack mystery. |
+| [16. Why won’t the report open?](chapters/16-broken-report.md) | [Fix a broken link and earn four points](games/broken-report/README.md). |
 
 [Play the missing uplink](games/missing-uplink/README.md) · [Free Linux games](games/free-terminal-games.md)
 
