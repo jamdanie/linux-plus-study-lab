@@ -93,3 +93,7 @@ For XK0-006 objective 5.3, [read Linux VLAN detail](labs/vlan-inspection.md) and
 ## File creation and access
 
 Extend XK0-006 objective 3.3 permissions practice by [reading file modes after creation](labs/mask-scope.md) and [testing which requested bits survive a mask](labs/mask-request.md).
+
+## Find a hidden instruction and isolate the right event
+
+For 2.1, [locate the hidden shift note](games/missing-uplink/README.md). For 1.5, [compare substring, word and field searches](labs/uplink-filter.md) and explain why their results differ.
