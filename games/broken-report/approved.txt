@@ -1,0 +1,2 @@
+R07 uplink 17
+status verified
