@@ -52,3 +52,7 @@ In a fresh directory, save two named files and generate one manifest with `sha25
 ## Separate content verification from mount verification
 
 Two disposable volumes both contain identical copies of yesterday's handoff. Their SHA-256 values match. Does that identify which volume is attached to the running writer? Inspect the mount mapping for that question. Use the checksum to verify the recovered contents and the [mount reader](container-inspect.md) to verify identity and destination.
+
+## Choose among competing copies
+
+[Run Checksum shift](../games/checksum-shift/README.md) and compare the three candidates before staging one. Record which check would still pass if the wrong version had its own valid manifest.
