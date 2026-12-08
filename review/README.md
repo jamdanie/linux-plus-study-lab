@@ -1467,3 +1467,53 @@ C. A matching receipt event. The receipt documents delivery. Carrier and invento
 B. Hides it from ordinary ls output. The dot affects listing conventions. Encryption and ownership are separate operations.
 
 </details>
+
+## Broken report review
+
+**Which tool prints a symbolic link’s stored target?**
+
+- A. readlink
+- B. pwd
+- C. chmod
+
+<details><summary>Check answer</summary>
+
+A. readlink. readlink prints the target. pwd shows your working directory and chmod changes permissions.
+
+</details>
+
+**Where does a relative symbolic link target start?**
+
+- A. The user’s home
+- B. The directory holding the link
+- C. The filesystem root
+
+<details><summary>Check answer</summary>
+
+B. The directory holding the link. The link’s parent supplies the base. The home directory and root apply only if the path leads there.
+
+</details>
+
+**Which Bash test recognizes a symbolic link even when its target is missing?**
+
+- A. -e
+- B. -d
+- C. -L
+
+<details><summary>Check answer</summary>
+
+C. -L. -L tests the link itself. -e checks existence through the link and -d checks for a directory.
+
+</details>
+
+**A source file changes after a regular copy is made. Which path keeps the earlier content?**
+
+- A. The independent copy
+- B. A symbolic link to the source
+- C. The source itself
+
+<details><summary>Check answer</summary>
+
+A. The independent copy. The copy holds its own data. A symbolic link resolves to the updated source.
+
+</details>
