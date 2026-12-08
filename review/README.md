@@ -1517,3 +1517,65 @@ C. -L. -L tests the link itself. -e checks existence through the link and -d che
 A. The independent copy. The copy holds its own data. A symbolic link resolves to the updated source.
 
 </details>
+
+## Checksum shift review
+
+**What changes a file’s SHA-256 digest in this lab?**
+
+- A. Renaming it
+- B. Appending a newline
+- C. Changing its mode
+
+<details><summary>Check answer</summary>
+
+B. Appending a newline. A newline changes the bytes. The filename and mode are filesystem metadata.
+
+</details>
+
+**Which command verifies a saved manifest?**
+
+- A. sha256sum -c rack.sha256
+- B. wc -c rack.txt
+- C. cat rack.sha256
+
+<details><summary>Check answer</summary>
+
+A. sha256sum -c rack.sha256. The check option recomputes and compares. wc counts bytes and cat displays text.
+
+</details>
+
+**A digest matches yesterday’s report. What does that establish?**
+
+- A. The cable is still connected
+- B. The report was created today
+- C. The bytes match the reference with high confidence
+
+<details><summary>Check answer</summary>
+
+C. The bytes match the reference with high confidence. A match supports integrity relative to that reference. It cannot establish live connectivity or creation time.
+
+</details>
+
+**Two files have equal byte counts. What checks their contents directly?**
+
+- A. ls -l
+- B. cmp
+- C. pwd
+
+<details><summary>Check answer</summary>
+
+B. cmp. cmp compares file bytes. A listing shows metadata and pwd shows the working directory.
+
+</details>
+
+**Who can establish that a reference digest came from the intended publisher?**
+
+- A. A verified publisher signature using a trusted key
+- B. A matching filename
+- C. An identical byte count
+
+<details><summary>Check answer</summary>
+
+A. A verified publisher signature using a trusted key. A verified signature supports source authentication. Names and sizes can be duplicated.
+
+</details>
