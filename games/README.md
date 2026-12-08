@@ -61,3 +61,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Play the permissions shift
 
 [Predict two modes visually](../visual/mask-board.md), then [work three access tickets](mask-shift.md). Check each decision against the actual request, mask or parent directory.
+
+## Find the missing uplink
+
+[Investigate a moved cable](missing-uplink/README.md) in your browser or run the Bash checker for a score. [Choose another free game](free-terminal-games.md) by setup and learning goal.
