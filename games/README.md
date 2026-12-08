@@ -65,3 +65,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Find the missing uplink
 
 [Investigate a moved cable](missing-uplink/README.md) in your browser or run the Bash checker for a score. [Choose another free game](free-terminal-games.md) by setup and learning goal.
+
+## Repair the report after the cable move
+
+[The broken report](broken-report/README.md) picks up after the R07 mystery. Change a link and a file mode in a temporary directory. The Bash checker grades four conditions.
