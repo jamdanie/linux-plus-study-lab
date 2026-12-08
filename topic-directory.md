@@ -19,5 +19,6 @@ Use your browser’s Find command for a tool, symptom or term. Read the linked c
 | VLAN, trunk, access port, 802.1Q | [The cable is up. Where did VLAN 20 go?](chapters/13-vlan-ticket.md) |
 | umask, chmod, file mode, directory search | [Who can read the next shift’s report?](chapters/14-creation-mask.md) |
 | dotfiles, ls -a, grep -w, awk | [Find the missing uplink](chapters/15-uplink.md) |
+| readlink, symbolic link, dangling link, inode | [Repair a broken report](chapters/16-broken-report.md) |
 
 [Browse games](games/README.md) · [Review cards](review/README.md) · [Exam objectives](objectives.md)
