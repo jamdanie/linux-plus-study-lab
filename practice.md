@@ -113,3 +113,7 @@ Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu)
 ## Play without installing a game
 
 [Choose a free game](games/free-terminal-games.md) or [start the rack mystery on GitHub](games/missing-uplink/README.md). For real command practice, repeat the [three-filter experiment](labs/uplink-filter.md) in a browser terminal.
+
+## Practice a broken shortcut
+
+[Watch the target disappear](labs/report-copy.md) in a free terminal. Then [repair the shift report](games/broken-report/README.md) and keep your before-and-after scores.
