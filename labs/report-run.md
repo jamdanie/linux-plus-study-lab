@@ -35,3 +35,7 @@ cat -n inventory.log
 ```
 
 Expect status 0 and a second record. For a portfolio note, save the failed status, the before-and-after counts, and the change that restored output. This run tests the report command. To investigate its scheduled launch, continue to the [timer inspection lab](timer-inspection.md).
+
+## What if the reporter claims success?
+
+[Reproduce a failed read that returns status zero](../chapters/18-report-publish.md). Inspect both stages of the pipeline, then test whether a failed run changes the published file.
