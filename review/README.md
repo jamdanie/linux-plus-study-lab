@@ -1579,3 +1579,79 @@ B. cmp. cmp compares file bytes. A listing shows metadata and pwd shows the work
 A. A verified publisher signature using a trusted key. A verified signature supports source authentication. Names and sizes can be duplicated.
 
 </details>
+
+## Chapter 18
+
+Try these after the [publisher ticket](../chapters/18-report-publish.md). Use the tag `chapter_18` in Anki.
+
+A two-stage Bash pipeline prints a missing-file error and returns zero with pipefail off. Which observation explains both?
+
+- A. The shell suppressed the diagnostic
+- B. The reader failed and the sorter succeeded
+- C. Zero proves both feeds were readable
+
+<details><summary>Show answer</summary>
+
+**B. The reader failed and the sorter succeeded**
+
+- A. The message reached the terminal.
+- B. The final stage supplied the pipeline status.
+- C. A successful sorter can process a partial stream.
+
+Takeaway: Read each stage’s status before deciding the job succeeded.
+
+</details>
+
+Immediately after the pipeline, which Bash value gives the status of each stage in order?
+
+- A. $?
+- B. $$
+- C. ${PIPESTATUS[*]}
+
+<details><summary>Show answer</summary>
+
+**C. ${PIPESTATUS[*]}**
+
+- A. This holds one overall status.
+- B. This identifies the shell process.
+- C. The array contains the stage results from left to right.
+
+Takeaway: Inspect the array before another command replaces it.
+
+</details>
+
+With pipefail on, a missing input now returns 1, but the published file lost a rack. Which change protects the previous report?
+
+- A. Write a staging file and rename it after success
+- B. Send error messages to a log
+- C. Append every run to the report
+
+<details><summary>Show answer</summary>
+
+**A. Write a staging file and rename it after success**
+
+- A. A failed run can discard its draft and leave the published name alone.
+- B. Moving diagnostics leaves output redirection unchanged.
+- C. Appending mixes old and new inventories.
+
+Takeaway: Check the status before replacing the published file.
+
+</details>
+
+Both feed files exist and have zero rows. Which outcome meets this inventory ticket?
+
+- A. Fail because the files are empty
+- B. Keep yesterday’s rack IDs
+- C. Publish an empty list and return zero
+
+<details><summary>Show answer</summary>
+
+**C. Publish an empty list and return zero**
+
+- A. The ticket accepts a readable empty feed.
+- B. Stale IDs would describe a different run.
+- C. Both reads succeeded and there are zero IDs to publish.
+
+Takeaway: Test empty input separately from missing input.
+
+</details>
