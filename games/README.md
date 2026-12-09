@@ -73,3 +73,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Verify the repaired report
 
 [Play Checksum shift](checksum-shift/README.md). Choose among three reports, preserve the originals and verify the staged copy for three points.
+
+## Rescue the morning inventory
+
+[Open the publisher ticket](../chapters/18-report-publish.md). Earn four points by repairing a real Bash script. A fix that reports an error but still overwrites the last complete list earns partial credit.

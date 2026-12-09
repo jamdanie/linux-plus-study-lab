@@ -105,3 +105,7 @@ For 2.1, [compare a copy and a symbolic link](labs/report-copy.md). For 3.3, [re
 ## Integrity practice
 
 For XK0-006 objective 3.5, [identify a changed byte](labs/invisible-byte.md) and [verify a recovered report](games/checksum-shift/README.md). Explain how you obtained the expected digest.
+
+## Shell scripting and return codes
+
+For XK0-006 objective 4.2, [repair an inventory publisher](chapters/18-report-publish.md). Use arguments, a conditional publication step and return codes. Demonstrate that a caller can detect a missing feed and that the previous complete report survives.

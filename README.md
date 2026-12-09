@@ -11,7 +11,7 @@ Start with one question: if a command says a file is missing, how do you tell wh
 | 1. System management | [Filesystem space](chapters/03-storage.md) · [Interfaces and routes](chapters/05-interfaces.md) · [Search log text](chapters/02-logs.md) · [Separate output and errors](labs/streams.md) · [Restore a backup](labs/archive.md) |
 | 2. Services and user management | [Paths and directories](chapters/01-terminal.md) · [Hard and symbolic links](labs/links.md) · [Owner and group](labs/identity.md) · [Processes and jobs](chapters/04-processes.md) · [Container storage](visual/container-layers.md) |
 | 3. Security | [File permissions](labs/permissions.md) · [Verify a checksum](labs/checksum.md) |
-| 4. Automation, orchestration, and scripting | [Bash conditions and exit status](labs/script.md) · [Git staging and diffs](labs/git.md) |
+| 4. Automation, orchestration, and scripting | [Bash conditions and exit status](labs/script.md) · [Pipeline reports success with a missing input](chapters/18-report-publish.md) · [Git staging and diffs](labs/git.md) |
 | 5. Troubleshooting | [Investigate a storage ticket](chapters/03-storage.md) · [Trace a cable to an interface](chapters/05-interfaces.md) |
 
 ## Play DNS Shift
@@ -73,6 +73,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [15. Can we close the ticket?](chapters/15-uplink.md) | Find a hidden note and solve a rack mystery. |
 | [16. Why won’t the report open?](chapters/16-broken-report.md) | [Fix a broken link and earn four points](games/broken-report/README.md). |
 | [17. Which report can the next shift trust?](chapters/17-checksum.md) | [Find the approved copy in Checksum shift](games/checksum-shift/README.md). |
+| [18. Why did a failed inventory job say it succeeded?](chapters/18-report-publish.md) | Repair a Bash publisher and prove a failed read preserves the last good report. |
 
 [Play the missing uplink](games/missing-uplink/README.md) · [Free Linux games](games/free-terminal-games.md)
 
