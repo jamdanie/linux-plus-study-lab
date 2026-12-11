@@ -5,7 +5,7 @@ import subprocess
 import tempfile
 
 
-def grade(script, directory):
+def grade(script, directory, missing_feed):
     first = directory / "west feed"
     second = directory / "east feed"
     report = directory / "published report"
@@ -25,7 +25,9 @@ def grade(script, directory):
     checks = [("Merge both feeds, sort and remove duplicates",
                status == 0 and matches(b"R04\nR12\nR20\n"),
                "Use both input arguments. A successful run must write the sorted IDs once each.")]
-    second.unlink()
+    missing = first if missing_feed == "west" else second
+    missing.unlink()
+    print(f"Offline feed: {missing_feed}")
     previous = b"R03\nR09\n"
     report.write_bytes(previous)
     status = publish()
@@ -54,11 +56,13 @@ def grade(script, directory):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("script", type=Path)
+    parser.add_argument("--offline", choices=("west", "east"), default="east",
+                        help="choose which feed disappears during the failure test")
     args = parser.parse_args()
     if not args.script.is_file():
         parser.error("Give the path to your publisher script.")
     with tempfile.TemporaryDirectory() as work:
         try:
-            raise SystemExit(grade(args.script.resolve(), Path(work)))
+            raise SystemExit(grade(args.script.resolve(), Path(work), args.offline))
         except subprocess.TimeoutExpired:
             parser.exit(1, "Publisher still running after five seconds. Read from the two feed arguments.\n")
