@@ -80,6 +80,17 @@ python3 "$kit/check.py" publish.sh
 
 The starter earns 2/4. The checker runs your script with fresh temporary inputs and checks the status and bytes on disk. Each missed point has its own hint. Re-run after each edit. [Open one worked repair](../games/report-publish/solution.md).
 
+## Replay with the west feed offline
+
+Predict whether a repair that checks only the east filename will pass when west disappears. Run both rounds from the practice directory. Each starts with two healthy feeds, removes the named feed, then checks a valid empty inventory.
+
+```bash
+python3 "$kit/check.py" publish.sh --offline east
+python3 "$kit/check.py" publish.sh --offline west
+```
+
+Record each score separately. If only one round passes, inspect where the script checks its first and second arguments. A working repair returns a failure and preserves the previous report whichever feed disappears.
+
 ## Close the ticket
 
 With east still offline, restore the saved report and test your repaired script in the same terminal.
