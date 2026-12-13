@@ -22,3 +22,25 @@ A terminal window is enough for these labs. Packet Tracer can help you draw a ne
 ## Check what this terminal can run
 
 For the new exercises, run `command -v awk sort uniq python3 dpkg-query` inside Linux. Each line names an available program. The pipeline puzzle uses sort and uniq, and the rack calculation uses awk. If dpkg-query is absent on a different distribution, use the Ubuntu playground for the package exercise. [Choose a practice space](practice.md)
+
+## Run the quiz
+
+In Ubuntu or WSL, check for Git and Python 3.9 or newer. Use the [browser cards](review/README.md) if either tool is missing.
+
+```bash
+git --version
+python3 --version
+```
+
+For a new checkout, run the next two lines once. If you already have the current repository, open its top directory instead.
+
+```bash
+git clone https://github.com/jamdanie/linux-plus-study-lab.git
+cd linux-plus-study-lab
+```
+
+```bash
+python3 review/quiz.py --topic chapter_01 --count 1
+```
+
+Expect one question about paths. Type one letter and press Enter. To finish after a miss, press Enter at the retry prompt. Run the same command again for a fresh round. The quiz reads the local deck and needs no account or package installation. [Select another topic](review/README.md#terminal-quiz).

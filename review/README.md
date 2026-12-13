@@ -1,6 +1,52 @@
 # Chapter review cards
 
-On GitHub, choose a chapter and open each answer after making your choice. In Anki Desktop, download [the tab-separated deck](linux-plus.tsv) using the raw download button, then choose **File → Import**. Use the Basic note type and a deck named `Linux+ XK0-006`. In the preview, check that columns 1, 2, and 3 map to Front, Back, and Tags. Filter by `chapter_01`, `chapter_02`, `chapter_03`, `chapter_04`, or `chapter_05` to study one lesson. [Anki text import guide](https://docs.ankiweb.net/importing/text-files.html)
+Pick a chapter below to practice in your browser. Choose an answer before opening the explanation. For a scored round, use the [terminal quiz](#terminal-quiz). [Return to the study guide](../README.md).
+
+| Lesson | Browser cards | Quiz and Anki tag |
+| --- | --- | --- |
+| [1. Terminal](../chapters/01-terminal.md) | [Practice](#chapter-1) | `chapter_01` |
+| [2. Logs](../chapters/02-logs.md) | [Practice](#chapter-2) | `chapter_02` |
+| [3. Storage](../chapters/03-storage.md) | [Practice](#chapter-3) | `chapter_03` |
+| [4. Processes](../chapters/04-processes.md) | [Practice](#chapter-4) | `chapter_04` |
+| [5. Interfaces](../chapters/05-interfaces.md) | [Practice](#chapter-5) | `chapter_05` |
+| [6. Scheduling](../chapters/06-scheduling.md) | [Practice](#scheduling-shift) | `chapter_06` |
+| [7. Disk arrays](../chapters/07-disk-arrays.md) | [Practice](#disk-array-review) | `chapter_07` |
+| [8. Memory](../chapters/08-memory.md) | [Practice](#memory-review) | `chapter_08` |
+| [9. Packages](../chapters/09-packages.md) | [Practice](#package-review) | `chapter_09` |
+| [10. Restore points](../chapters/10-restore-points.md) | [Practice](#restore-point-review) | `chapter_10` |
+| [11. Port census](../chapters/11-port-census.md) | [Practice](#port-census-review) | `chapter_11` |
+| [12. Route choice](../chapters/12-route-choice.md) | [Practice](#route-choice-review) | `chapter_12` |
+| [13. Vlan ticket](../chapters/13-vlan-ticket.md) | [Practice](#vlan-review) | `chapter_13` |
+| [14. Creation mask](../chapters/14-creation-mask.md) | [Practice](#creation-mask-review) | `chapter_14` |
+| [15. Uplink](../chapters/15-uplink.md) | [Practice](#uplink-review) | `chapter_15` |
+| [16. Broken report](../chapters/16-broken-report.md) | [Practice](#broken-report-review) | `chapter_16` |
+| [17. Checksum](../chapters/17-checksum.md) | [Practice](#checksum-shift-review) | `chapter_17` |
+| [18. Report publish](../chapters/18-report-publish.md) | [Practice](#chapter-18) | `chapter_18` |
+
+## Terminal quiz
+
+From the repository root, run one command at a time with Python 3.9 or newer. [Set up your checkout](../setup.md#run-the-quiz).
+
+```bash
+python3 review/quiz.py
+python3 review/quiz.py --list
+python3 review/quiz.py --topic chapter_06
+python3 review/quiz.py --topic dns_shift --count 2 --seed 7
+```
+
+The first command draws five mixed questions. The second lists tags and counts. A topic by itself gives you all its cards. The last command draws two DNS questions in a repeatable order.
+
+Enter A, B or C. Each answer reveals the explanation. After a miss, write down the printed ID and review the linked chapter above. Enter **y** at the end for a separate score on just the missed questions. Your first score stays visible. To repeat selected questions later, replace the sample IDs below with yours.
+
+```bash
+python3 review/quiz.py --ids chapter_01-01 scheduling-02
+```
+
+IDs use the first tag and the question's position within that tag. Chapter 6 uses the original `scheduling` prefix. Save IDs with the version of the deck you practiced. The quiz keeps scores in the terminal only.
+
+## Import into Anki
+
+In Anki Desktop, download [the tab-separated deck](linux-plus.tsv) using the raw download button, then choose **File → Import**. Use the Basic note type and a deck named `Linux+ XK0-006`. In the preview, check that columns 1, 2, and 3 map to Front, Back, and Tags. In Browse, try `tag:chapter_06` for the four scheduling decisions. [Anki text import guide](https://docs.ankiweb.net/importing/text-files.html)
 
 ## Chapter 1
 
