@@ -13,3 +13,5 @@ The collector has three files named a.txt, b.txt and c.txt. One lists the wrong 
 Renaming a file preserves its contents. Adding a newline changes them. A mismatch tells you to investigate the difference. It cannot tell you whether a person edited the file, an export changed line endings or the transfer was incomplete.
 
 [See the decision tree](../visual/digest-board.md) · [Try the newline lab](../labs/invisible-byte.md) · [Play Checksum shift](../games/checksum-shift/README.md) · [Book contents](../README.md)
+
+[Review Chapter 17](../review/README.md#checksum-shift-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_17`

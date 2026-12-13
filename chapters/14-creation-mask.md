@@ -12,3 +12,5 @@ Two technicians run the same command to create a rack note. One gets mode 644 an
 Read octal digits left to right as owner, group and others. Within each digit, read is 4, write is 2 and execute or search is 1. A 027 mask clears group write and every permission for others. A typical new report becomes 640. A typical new directory becomes 750. This model assumes the parent has no default access control list (ACL). A default ACL changes how Linux derives the initial mode.
 
 [Predict the bits](../visual/mask-board.md) · [Watch the shell create files](../labs/mask-scope.md) · [Play the handoff tickets](../games/mask-shift.md) · [Linux umask manual](https://man7.org/linux/man-pages/man2/umask.2.html)
+
+[Review Chapter 14](../review/README.md#creation-mask-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_14`

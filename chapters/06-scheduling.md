@@ -21,3 +21,5 @@ In a user crontab, `15 9 * * 1-5 /opt/lab/report` asks cron to run the command a
 3. [Work the dispatch tickets](../games/dispatch.md) before opening the answers.
 
 For XK0-006, connect scheduling tools with objective 2.3 and systemd timers with 2.5. [Objective tracker](../objectives.md) · [Chapter list](../README.md)
+
+[Review Chapter 6](../review/README.md#scheduling-shift) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_06`

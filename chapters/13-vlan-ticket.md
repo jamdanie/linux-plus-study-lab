@@ -13,3 +13,5 @@ A rack collector stopped delivering inventory after a switch change. Its cable i
 A host can use an ordinary Ethernet interface on an access port. On a tagged trunk it can use a VLAN interface with a specific ID. Seeing carrier tells you the physical link is active. Matching the configured VLAN at both ends is a separate check. An interface name such as ens3.20 is a naming convention. Read its configured ID before drawing a conclusion.
 
 [Trace the frame](../visual/vlan-frame.md) · [Inspect Linux](../labs/vlan-inspection.md) · [Compare both endpoints](../labs/vlan-audit.md) · [Book contents](../README.md)
+
+[Review Chapter 13](../review/README.md#vlan-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_13`

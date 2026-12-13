@@ -14,3 +14,5 @@ A shift handoff lists six switch ports across three racks. You need a count for 
 These exercises use a simple comma-delimited file with no quoted commas or multiline values. A spreadsheet export with those features needs a CSV parser. The report describes the recorded state. Before dispatching a technician, check how recently the inventory was collected and whether each port was expected to be in use.
 
 [See each stage](../visual/port-census.md) · [Run the report](../labs/port-census.md) · [Play the shift](../games/port-census.md) · [Table of contents](../README.md)
+
+[Review Chapter 11](../review/README.md#port-census-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_11`

@@ -12,3 +12,5 @@ A technician lists a directory and sees current. Opening it fails. Both observat
 Copying the approved report into current would make it readable today. The next edit to approved.txt could leave the copy stale. A link lets readers follow the target as its contents change.
 
 [Play the repair game](../games/broken-report/README.md) · [Compare a copy with a link](../labs/report-copy.md) · [GNU ln manual](https://www.gnu.org/software/coreutils/manual/html_node/ln-invocation.html)
+
+[Review Chapter 16](../review/README.md#broken-report-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_16`

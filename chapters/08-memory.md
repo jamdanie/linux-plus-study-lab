@@ -13,3 +13,5 @@ A technician sees 180 MiB free on an 8 GiB machine and asks for another memory m
 Start with the [two-server puzzle](../visual/memory-board.md), then [measure a process you launch yourself](../labs/memory-pulse.md). Finish by deciding what you could actually tell a technician in the [memory desk tickets](../games/memory-desk.md).
 
 [free manual](https://man7.org/linux/man-pages/man1/free.1.html) · [Table of contents](../README.md)
+
+[Review Chapter 8](../review/README.md#memory-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_08`

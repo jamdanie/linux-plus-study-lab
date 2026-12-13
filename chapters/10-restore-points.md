@@ -15,3 +15,5 @@ Start with the time of the unwanted change. A recent successful backup can conta
 Work through the [backup timeline](../visual/restore-calendar.md), then [restore an actual inventory](../labs/rack-restore-chain.md). The [recovery desk](../games/recovery-desk.md) asks you to decide whether the ticket can close.
 
 [GNU tar incremental backup manual](https://www.gnu.org/software/tar/manual/html_node/Incremental-Dumps.html) · [Book contents](../README.md)
+
+[Review Chapter 10](../review/README.md#restore-point-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_10`

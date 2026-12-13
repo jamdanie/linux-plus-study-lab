@@ -29,7 +29,7 @@ Expect exit status 0 and no process row for the short timer. The header may stil
 
 **Try it.** Before the two minutes expire, use the first PID with `ps` again. Why can two commands named `sleep` finish at different times? Each invocation started a separate process with its own PID and duration. For a support note, capture the command name and PID while the longer timer is still running. The name alone can't tell the two timers apart.
 
-[Previous: storage](03-storage.md) · [Next: cables and interfaces](05-interfaces.md) · [Chapter 4 cards](../review/README.md#chapter-4)
+[Previous: storage](03-storage.md) · [Next: cables and interfaces](05-interfaces.md) · [Chapter 4 cards](../review/README.md#chapter-4) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_04`
 
 ## Watch one timer in a process viewer
 

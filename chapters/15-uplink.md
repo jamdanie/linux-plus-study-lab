@@ -12,3 +12,5 @@ Two racks have similar labels. One port number appears on both switches. The onl
 A leading dot affects ordinary listings. Permissions determine who can read the file. A word match can still pick up R07 in a comment, so use a field comparison when the position matters. The supplied CSV uses simple values without embedded commas.
 
 [Play the mystery](../games/missing-uplink/README.md) · [Trace the evidence](../visual/uplink-evidence.md) · [Test your filter](../labs/uplink-filter.md) · [Book contents](../README.md)
+
+[Review Chapter 15](../review/README.md#uplink-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_15`

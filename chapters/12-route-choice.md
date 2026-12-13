@@ -13,3 +13,5 @@ A Linux host sends reports to 198.51.100.140. Two gateways advertise paths into 
 For this chapter, assume ordinary unicast routes in one routing table. First keep the routes that match the destination. Then choose the longest matching prefix. A more specific route can win even when its metric is larger. Linux systems with policy routing can select different tables based on rules.
 
 [Predict the gateway](../visual/route-choice.md) · [Ask the kernel](../labs/route-lookup.md) · [Play the routing tickets](../games/route-choice.md) · [Table of contents](../README.md)
+
+[Review Chapter 12](../review/README.md#route-choice-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_12`

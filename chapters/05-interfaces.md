@@ -37,7 +37,7 @@ ip route show default
 
 **Portfolio note.** Draw the two cable endpoints and label them. Underneath, include one observation from your own terminal and one thing the output can't establish, such as the physical switch port number. Mark a VM diagram as virtual.
 
-[Previous: processes](04-processes.md) · [Chapter 5 cards](../review/README.md#chapter-5) · [Practice resources](../practice.md)
+[Previous: processes](04-processes.md) · [Chapter 5 cards](../review/README.md#chapter-5) · [Practice resources](../practice.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_05`
 
 ## Choose a visual network exercise
 

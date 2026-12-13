@@ -42,7 +42,7 @@ The results should be 4 and 2. The double arrow appends. A single arrow would re
 
 </details>
 
-[Previous: terminal basics](01-terminal.md) · [Review cards](../review/README.md) · [Next: investigate storage](03-storage.md)
+[Previous: terminal basics](01-terminal.md) · [Review cards](../review/README.md#chapter-2) · [Next: investigate storage](03-storage.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_02`
 
 ## Find the most frequent event label
 

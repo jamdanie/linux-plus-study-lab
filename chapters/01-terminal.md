@@ -45,4 +45,4 @@ Use `cd ..`, then `cat notes/handoff.txt`. Two dots mean the parent directory. U
 
 </details>
 
-[Review cards](../review/README.md) · [Next: search a log](02-logs.md)
+[Review cards](../review/README.md#chapter-1) · [Next: search a log](02-logs.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_01`

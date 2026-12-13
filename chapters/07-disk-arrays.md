@@ -17,3 +17,5 @@ A mirror also mirrors changes. If someone overwrites the report, both working me
 Start with the [four-bay exercise](../visual/four-bays.md). Then [inspect the Linux device tree](../labs/disk-tree.md) and [read a mirror status capture](../labs/mirror-status.md). Finish with the [drive desk game](../games/drive-desk.md).
 
 [Linux kernel software RAID documentation](https://docs.kernel.org/admin-guide/md.html) · [Table of contents](../README.md)
+
+[Review Chapter 7](../review/README.md#disk-array-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_07`

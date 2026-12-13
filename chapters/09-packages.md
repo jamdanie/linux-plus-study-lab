@@ -18,3 +18,5 @@ On Ubuntu and Debian, dpkg tracks local package state. APT uses repository metad
 3. [Solve the dependency puzzle](../visual/package-map.md) and [close three package tickets](../games/package-desk.md).
 
 This chapter covers part of Linux+ XK0-006 objective 2.4, managing software. [Objective tracker](../objectives.md) · [Table of contents](../README.md)
+
+[Review Chapter 9](../review/README.md#package-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_09`
