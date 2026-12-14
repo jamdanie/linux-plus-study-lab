@@ -22,6 +22,7 @@ Pick a chapter below to practice in your browser. Choose an answer before openin
 | [16. Broken report](../chapters/16-broken-report.md) | [Practice](#broken-report-review) | `chapter_16` |
 | [17. Checksum](../chapters/17-checksum.md) | [Practice](#checksum-shift-review) | `chapter_17` |
 | [18. Report publish](../chapters/18-report-publish.md) | [Practice](#chapter-18) | `chapter_18` |
+| [19. Git handoff](../chapters/19-git-handoff.md) | [Practice](#chapter-19) | `chapter_19` |
 
 ## Terminal quiz
 
@@ -1699,5 +1700,117 @@ Both feed files exist and have zero rows. Which outcome meets this inventory tic
 - C. Both reads succeeded and there are zero IDs to publish.
 
 Takeaway: Test empty input separately from missing input.
+
+</details>
+
+## Chapter 19
+
+[Replay the rack ticket](../chapters/19-git-handoff.md) or run `python3 review/quiz.py --topic chapter_19` from the guide root.
+
+**HEAD has port 7, the index has port 12 and the working file has port 8. What does a plain git commit record for this file?**
+
+- A. Port 8
+- B. Port 12
+- C. Port 7
+
+<details><summary>Show answer</summary>
+
+**B. Port 12**
+
+- A. The latest edit still needs staging.
+- B. The plain commit uses the index.
+- C. HEAD holds the previous snapshot.
+
+Takeaway: Read the index before approving a commit.
+
+</details>
+
+**Which command lists every filename currently staged for the next commit?**
+
+- A. git diff --cached --name-only
+- B. git diff --name-only
+- C. git log -1 --oneline
+
+<details><summary>Show answer</summary>
+
+**A. git diff --cached --name-only**
+
+- A. This compares the index with HEAD and prints changed paths.
+- B. The ordinary diff shows working edits relative to the index.
+- C. The log describes an existing commit.
+
+Takeaway: Check the scope of the proposed change.
+
+</details>
+
+**A tracked note has a staged edit you want to keep on disk but exclude from the commit. Which command fits?**
+
+- A. git add notes.txt
+- B. git restore notes.txt
+- C. git restore --staged notes.txt
+
+<details><summary>Show answer</summary>
+
+**C. git restore --staged notes.txt**
+
+- A. Adding the path stages the current draft.
+- B. Plain restore reads from the index and writes to disk.
+- C. The staged form restores the index entry from HEAD and preserves the working edit.
+
+Takeaway: Choose which copy to change before restoring a path.
+
+</details>
+
+**A new *.log rule hides fresh.log, but tracked.log remains staged. Why?**
+
+- A. The rule only covers empty files.
+- B. The index already contains tracked.log.
+- C. The rule needs a commit before Git reads it.
+
+<details><summary>Show answer</summary>
+
+**B. The index already contains tracked.log.**
+
+- A. The wildcard matches names regardless of file size.
+- B. Ignore rules apply to untracked files. The staged path already has an index entry.
+- C. Git already applied the working rule to fresh.log.
+
+Takeaway: Use git ls-files to check whether a path is in the index.
+
+</details>
+
+**Which command restores the latest stash while keeping the saved entry available after success?**
+
+- A. git stash apply
+- B. git stash pop
+- C. git stash list
+
+<details><summary>Show answer</summary>
+
+**A. git stash apply**
+
+- A. Apply restores saved changes while retaining the entry.
+- B. A successful pop drops the applied entry.
+- C. List displays entries without applying them.
+
+Takeaway: Use apply when you want to verify recovery first.
+
+</details>
+
+**After a normal single-parent commit, which command lists the paths changed by that commit?**
+
+- A. git status --short
+- B. git diff --cached --name-only
+- C. git diff HEAD~1 HEAD --name-only
+
+<details><summary>Show answer</summary>
+
+**C. git diff HEAD~1 HEAD --name-only**
+
+- A. Status reports current local changes.
+- B. The cached diff compares the current index with HEAD.
+- C. These two revisions compare the parent and the new commit.
+
+Takeaway: Use two committed snapshots to audit a completed change.
 
 </details>
