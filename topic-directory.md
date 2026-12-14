@@ -22,6 +22,8 @@ Use your browser’s Find command for a tool, symptom or term. Read the linked c
 | readlink, symbolic link, dangling link, inode | [Repair a broken report](chapters/16-broken-report.md) |
 | SHA-256, checksum, manifest, cmp | [Which report can the next shift trust?](chapters/17-checksum.md) |
 | pipefail, PIPESTATUS, partial report, staging file, false success | [Diagnose a failed publisher](chapters/18-report-publish.md) |
+| Git, HEAD, index, working tree, git restore --staged, MM | [Prepare a rack change](chapters/19-git-handoff.md) · [Compare three snapshots](visual/git-snapshots.md) |
+| .gitignore, git rm --cached, stash, commit history | [Ignored logs](labs/git-ignore.md) · [Pause a draft](labs/git-stash.md) · [Audit a commit](labs/git-commit.md) |
 
 [Browse games](games/README.md) · [Review cards](review/README.md) · [Exam objectives](objectives.md)
 

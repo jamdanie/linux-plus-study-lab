@@ -64,3 +64,7 @@ bash "$kit/check.sh" "$side"
 ```
 
 When finished, use `cd "$guide"` to return to the guide. Delete only the temporary practice directories you recorded with `pwd` once you have saved your evidence.
+
+## After the ticket
+
+[Compare the snapshots visually](../visual/git-snapshots.md) or [review six decisions](../review/README.md#chapter-19). For a longer session, [stash the draft](../labs/git-stash.md) after scoring 4/4 and then [audit a local commit](../labs/git-commit.md). [Return to the book](../README.md#read-the-book).

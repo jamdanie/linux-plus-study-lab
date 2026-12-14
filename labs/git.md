@@ -35,3 +35,7 @@ Run git add handoff again. The ordinary diff should then be empty and the cached
 ## Read the two status columns
 
 After editing the staged file in this lab, run `git status --short`. Expect `AM handoff`. The left column shows the new file staged for addition. The right column shows a further working-tree modification. Stage the correction and run the same check again: the M disappears. Now [follow the commit on a branch graph](../visual/branch-map.md).
+
+## Finish a shift
+
+[Compare HEAD, the index and the working file](../visual/git-snapshots.md). Then [start a scored ticket](../chapters/19-git-handoff.md) from the study repository root in a fresh terminal. After earning 4/4, [pause the draft](git-stash.md) and [audit your commit](git-commit.md). For a separate exercise on files that keep showing up after you ignore them, [test a log rule](git-ignore.md).

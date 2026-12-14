@@ -81,3 +81,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Practice after a game
 
 Run the [terminal quiz](../review/README.md#terminal-quiz) from the repo root. Pair Storage Shift with `--topic storage_shift`, Service Desk with `--topic service_desk`, Container Shift with `--topic container_shift` and DNS Shift with `--topic dns_shift`. Each includes four decisions. Retry a miss, then return to the ticket and identify the line that supports your answer.
+
+## Prepare a Git handoff
+
+[Start the west ticket](../chapters/19-git-handoff.md). Score four points for the proposed port, staged paths, local edits and baseline history. Then switch to east and repeat with a different approved port. [Read the snapshots without a terminal](../visual/git-snapshots.md).
