@@ -85,3 +85,7 @@ Run the [terminal quiz](../review/README.md#terminal-quiz) from the repo root. P
 ## Prepare a Git handoff
 
 [Start the west ticket](../chapters/19-git-handoff.md). Score four points for the proposed port, staged paths, local edits and baseline history. Then switch to east and repeat with a different approved port. [Read the snapshots without a terminal](../visual/git-snapshots.md).
+
+## Recover a rack export
+
+[Play backup triage](../chapters/20-backup-triage.md). Earn one point each for keeping the original files, choosing an intact stream, selecting the approved version and restoring the right bytes. Replay R12 after R07. [Practice the decision in a browser](../visual/backup-decision.md).

@@ -14,7 +14,7 @@ New to Linux? [Open a terminal](setup.md) and [find a missing file](chapters/01-
 
 | XK0-006 domain | Jump directly to a topic |
 | --- | --- |
-| 1. System management | [Filesystem space](chapters/03-storage.md) · [Interfaces and routes](chapters/05-interfaces.md) · [Search log text](chapters/02-logs.md) · [Separate output and errors](labs/streams.md) · [Restore a backup](labs/archive.md) |
+| 1. System management | [Filesystem space](chapters/03-storage.md) · [Interfaces and routes](chapters/05-interfaces.md) · [Search log text](chapters/02-logs.md) · [Separate output and errors](labs/streams.md) · [Restore a backup](labs/archive.md) · [Check a damaged export](chapters/20-backup-triage.md) |
 | 2. Services and user management | [Paths and directories](chapters/01-terminal.md) · [Hard and symbolic links](labs/links.md) · [Owner and group](labs/identity.md) · [Processes and jobs](chapters/04-processes.md) · [Container storage](visual/container-layers.md) |
 | 3. Security | [File permissions](labs/permissions.md) · [Verify a checksum](labs/checksum.md) |
 | 4. Automation, orchestration, and scripting | [Bash conditions and exit status](labs/script.md) · [Pipeline reports success with a missing input](chapters/18-report-publish.md) · [Git staging and diffs](labs/git.md) · [Scored Git handoff](chapters/19-git-handoff.md) |
@@ -81,6 +81,7 @@ Start with the rack diagram if you're on a phone or don't have lab software inst
 | [17. Which report can the next shift trust?](chapters/17-checksum.md) | [Find the approved copy in Checksum shift](games/checksum-shift/README.md). |
 | [18. Why did a failed inventory job say it succeeded?](chapters/18-report-publish.md) | Repair a Bash publisher and prove a failed read preserves the last good report. |
 | [19. Which port will the next commit record?](chapters/19-git-handoff.md) | Stage the right rack change, keep a draft local and check your work for four points. |
+| [20. Why did a damaged backup print the right port?](chapters/20-backup-triage.md) | Test three gzip exports, recover the approved record and replay with another rack. |
 
 [Play the missing uplink](games/missing-uplink/README.md) · [Free Linux games](games/free-terminal-games.md)
 

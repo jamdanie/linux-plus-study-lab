@@ -117,3 +117,7 @@ From the repository root, run `python3 review/quiz.py --topic objective_5_3` for
 ## Version control with Git
 
 For XK0-006 objective 4.4, [stage one approved change](chapters/19-git-handoff.md), [test an ignore rule](labs/git-ignore.md), [stash a draft](labs/git-stash.md) and [audit a local commit](labs/git-commit.md). These local tasks cover part of the objective. Remote synchronization and rebasing need separate practice. [Review six decisions](review/README.md#chapter-19).
+
+## Compressed backup recovery
+
+For XK0-006 objective 1.6, [test and read gzip streams](chapters/20-backup-triage.md), [search with zgrep](labs/zgrep-records.md) and [inspect duplicate records](labs/gzip-members.md). Explain why a readable export can fail the business requirement. [Review the six decisions](review/README.md#chapter-20).
