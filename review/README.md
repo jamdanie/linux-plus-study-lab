@@ -23,6 +23,7 @@ Pick a chapter below to practice in your browser. Choose an answer before openin
 | [17. Checksum](../chapters/17-checksum.md) | [Practice](#checksum-shift-review) | `chapter_17` |
 | [18. Report publish](../chapters/18-report-publish.md) | [Practice](#chapter-18) | `chapter_18` |
 | [19. Git handoff](../chapters/19-git-handoff.md) | [Practice](#chapter-19) | `chapter_19` |
+| [20. Backup triage](../chapters/20-backup-triage.md) | [Practice](#chapter-20) | `chapter_20` |
 
 ## Terminal quiz
 
@@ -1812,5 +1813,117 @@ Takeaway: Use apply when you want to verify recovery first.
 - C. These two revisions compare the parent and the new commit.
 
 Takeaway: Use two committed snapshots to audit a completed change.
+
+</details>
+
+## Chapter 20
+
+[Open the backup ticket](../chapters/20-backup-triage.md) or run `python3 review/quiz.py --topic chapter_20` from the repository root.
+
+**A gzip reader printed R07 port=8, then returned status 1 with unexpected end of file. Which action fits the ticket?**
+
+- A. Publish the visible row
+- B. Reject the incomplete stream and check another export
+- C. Rename the file to a .txt extension
+
+<details><summary>Show answer</summary>
+
+**B. Reject the incomplete stream and check another export**
+
+- A. A reader can emit bytes before detecting damage.
+- B. The failed read means this copy needs replacement.
+- C. A different name leaves the damaged bytes intact.
+
+Takeaway: Check completion even when the output looks right.
+
+</details>
+
+**Which command checks a gzip stream without printing its decoded records?**
+
+- A. gzip -t rack.gz
+- B. cat rack.gz
+- C. zcat rack.gz
+
+<details><summary>Show answer</summary>
+
+**A. gzip -t rack.gz**
+
+- A. Test mode verifies the stream without emitting the records.
+- B. cat sends compressed bytes to the terminal.
+- C. zcat writes decompressed records to standard output.
+
+Takeaway: Use test mode when you only need the integrity result.
+
+</details>
+
+**Two exports pass gzip -t. The approved R07 record is port 8. What distinguishes the correct version?**
+
+- A. The shorter filename
+- B. A second identical integrity test
+- C. Compare the decoded rack and port with the approved record
+
+<details><summary>Show answer</summary>
+
+**C. Compare the decoded rack and port with the approved record**
+
+- A. Names can be arbitrary.
+- B. Both copies already passed that test.
+- C. The rack and port identify the requested state.
+
+Takeaway: An intact older copy can still describe the wrong change.
+
+</details>
+
+**Which search selects the exact line R07 port=8 and excludes R07 port=80?**
+
+- A. zgrep 'port=8' racks.gz
+- B. zgrep -Fx 'R07 port=8' racks.gz
+- C. zgrep -n 'R07' racks.gz
+
+<details><summary>Show answer</summary>
+
+**B. zgrep -Fx 'R07 port=8' racks.gz**
+
+- A. The shorter pattern also matches port 80.
+- B. Fixed text plus whole-line matching excludes a trailing zero.
+- C. Line numbers help locate hits but the rack alone matches both rows.
+
+Takeaway: Match the entire record when the format is fixed.
+
+</details>
+
+**A job appends the same valid gzip member twice. What should GNU zcat display?**
+
+- A. Two copies of the line
+- B. Only the last copy
+- C. Only the first copy
+
+<details><summary>Show answer</summary>
+
+**A. Two copies of the line**
+
+- A. Both members are decoded in sequence.
+- B. Appending preserves the earlier bytes.
+- C. GNU zcat continues into the next complete member.
+
+Takeaway: Count the records as well as checking stream integrity.
+
+</details>
+
+**Which approach keeps a previous report available if decompression fails halfway through?**
+
+- A. Redirect straight into the report
+- B. Append all decoded bytes to the report
+- C. Decode into a draft and replace the report only on success
+
+<details><summary>Show answer</summary>
+
+**C. Decode into a draft and replace the report only on success**
+
+- A. Redirection truncates the destination before completion.
+- B. A partial append mixes two runs.
+- C. A failed draft can be discarded while the previous report stays available.
+
+Takeaway: Publish only after checking the reader status.
 
 </details>
