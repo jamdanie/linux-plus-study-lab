@@ -24,3 +24,14 @@ Use your browser’s Find command for a tool, symptom or term. Read the linked c
 | pipefail, PIPESTATUS, partial report, staging file, false success | [Diagnose a failed publisher](chapters/18-report-publish.md) |
 
 [Browse games](games/README.md) · [Review cards](review/README.md) · [Exam objectives](objectives.md)
+
+## Review by symptom
+
+| If you keep mixing up… | Practice | Terminal tag |
+| --- | --- | --- |
+| Disk space and free inodes | [Storage shift](review/README.md#storage-shift-checkpoint) | `storage_shift` |
+| A timeout and a missing DNS record | [DNS shift](review/README.md#dns-shift-checkpoint) | `dns_shift` |
+| A running process and a fresh report | [Service desk](review/README.md#service-desk-checkpoint) | `service_desk` |
+| A container path and its backing storage | [Container shift](review/README.md#container-shift-checkpoint) | `container_shift` |
+
+[Run a focused quiz](review/README.md#terminal-quiz) or [browse all chapter tags](review/README.md).

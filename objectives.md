@@ -109,3 +109,7 @@ For XK0-006 objective 3.5, [identify a changed byte](labs/invisible-byte.md) and
 ## Shell scripting and return codes
 
 For XK0-006 objective 4.2, [repair an inventory publisher](chapters/18-report-publish.md). Use arguments, a conditional publication step and return codes. Demonstrate that a caller can detect a missing feed and that the previous complete report survives.
+
+## Check one objective at a time
+
+From the repository root, run `python3 review/quiz.py --topic objective_5_3` for network troubleshooting. Use `--list` to find other tagged questions. Some cards carry only a chapter or activity tag. For shell scripting under 4.2, use `--topic chapter_18` and [test the publisher](chapters/18-report-publish.md). A quiz score describes the selected cards. Use the official objectives above to track skills still needing practice.

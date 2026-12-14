@@ -1,10 +1,16 @@
 # Linux+ study lab
 
-Start with one question: if a command says a file is missing, how do you tell whether the file is gone or you're looking in the wrong directory? Chapter 1 walks through that problem in a real Linux shell. The chapters work in Ubuntu with Bash using a regular account.
+New to Linux? [Open a terminal](setup.md) and [find a missing file](chapters/01-terminal.md). If you already know the command or symptom, [look it up by keyword](topic-directory.md).
+
+| Time | Pick a starting point |
+| --- | --- |
+| 5 minutes | [Try five mixed questions and retry your misses](review/README.md#terminal-quiz) or [choose browser cards](review/README.md). |
+| 15 minutes | [Diagnose a broken link](games/broken-report/README.md) or [trace a cable](visual/rack-ticket.md). |
+| 30 minutes | [Repair an inventory job](chapters/18-report-publish.md) and save the before-and-after output for your portfolio. |
 
 ## Table of contents
 
-[Beginner chapters](#read-the-book) · [Exam objective tracker](objectives.md) · [Chapter flashcards](review/README.md) · [Restore challenge](review/restore-ticket.md)
+[Games](games/README.md) · [Beginner chapters](#read-the-book) · [Exam objective tracker](objectives.md) · [Chapter flashcards](review/README.md) · [Restore challenge](review/restore-ticket.md)
 
 | XK0-006 domain | Jump directly to a topic |
 | --- | --- |

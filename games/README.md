@@ -77,3 +77,7 @@ For a second game with no download, take the [three-ticket service shift](servic
 ## Rescue the morning inventory
 
 [Open the publisher ticket](../chapters/18-report-publish.md). Earn four points by repairing a real Bash script. A fix that reports an error but still overwrites the last complete list earns partial credit.
+
+## Practice after a game
+
+Run the [terminal quiz](../review/README.md#terminal-quiz) from the repo root. Pair Storage Shift with `--topic storage_shift`, Service Desk with `--topic service_desk`, Container Shift with `--topic container_shift` and DNS Shift with `--topic dns_shift`. Each includes four decisions. Retry a miss, then return to the ticket and identify the line that supports your answer.
