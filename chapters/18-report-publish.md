@@ -110,3 +110,7 @@ cat report
 Save the two statuses, the comparison message, and the four recovered IDs (R03, R07, R09, R12) in one terminal capture. Label it **Simulated rack inventory, real Bash output**. Under it, explain why the missing-feed run kept yesterday's report and which row proves the recovered run read today's east feed. `cmp` checks byte equality for the handoff. `diff -u` shows a teammate which lines changed.
 
 [Review the decision cards](../review/README.md#chapter-18) · [Find another ticket](../games/README.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_18`
+
+## Try a different failure
+
+[Protect yesterday's report during a failed decompression](../labs/gzip-preserve.md). Predict whether the old line survives when the input prints a complete record and the reader fails immediately afterward.

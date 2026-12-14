@@ -47,3 +47,7 @@ A restored archive contains reports/handoff. Before claiming a successful volume
 ## Recover a later change
 
 Once you can restore one archive, [recover a changed port assignment](rack-restore-chain.md). Read the port after each extraction and verify that an unchanged rack label survives both steps.
+
+## When the file prints a line and then fails
+
+[Try a damaged gzip export](../chapters/20-backup-triage.md). These exports contain plain text compressed directly with gzip. Use `zcat` to read a record. The tar archive above contains named members, so use `tar -tzf` to inspect its directory listing. If the job repeats a record, [check for consecutive gzip members](gzip-members.md).

@@ -17,3 +17,7 @@ Work through the [backup timeline](../visual/restore-calendar.md), then [restore
 [GNU tar incremental backup manual](https://www.gnu.org/software/tar/manual/html_node/Incremental-Dumps.html) · [Book contents](../README.md)
 
 [Review Chapter 10](../review/README.md#restore-point-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_10`
+
+## Verify the chosen copy
+
+[Work the backup ticket](20-backup-triage.md) to see why a recovery point still needs a read test. For a multi-rack export, [match the exact port in compressed text](../labs/zgrep-records.md).

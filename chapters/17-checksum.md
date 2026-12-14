@@ -15,3 +15,7 @@ Renaming a file preserves its contents. Adding a newline changes them. A mismatc
 [See the decision tree](../visual/digest-board.md) · [Try the newline lab](../labs/invisible-byte.md) · [Play Checksum shift](../games/checksum-shift/README.md) · [Book contents](../README.md)
 
 [Review Chapter 17](../review/README.md#checksum-shift-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_17`
+
+## What if both backups pass their own checks?
+
+[Compare a complete older export with a damaged current one](20-backup-triage.md). Explain which question requires an approved change record and which question a compression test can answer.
