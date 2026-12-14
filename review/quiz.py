@@ -68,7 +68,9 @@ def play(cards, label):
         print(display(card.back))
     print(f"\n{label} score: {len(cards) - len(missed)}/{len(cards)}")
     if missed:
-        print("Missed IDs:", " ".join(card.identifier for card in missed))
+        identifiers = " ".join(card.identifier for card in missed)
+        print("Missed IDs:", identifiers)
+        print("Replay from the repository root: python3 review/quiz.py --ids", identifiers)
         print("Review tags:", " ".join(sorted({card.tags[0] for card in missed})))
     return missed
 

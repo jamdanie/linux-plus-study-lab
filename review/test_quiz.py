@@ -59,6 +59,15 @@ class StudyChecks(unittest.TestCase):
         self.assertIn("Retry score: 1/1", output)
         self.assertEqual(output.count("[scheduling-02]"), 1)
 
+    def test_replay_command_tracks_remaining_misses(self):
+        output = self.run_quiz("--ids", "chapter_01-01", "scheduling-02",
+                               answers="a\na\ny\nb\na\n")
+        commands = re.findall(r"python3 review/quiz.py --ids (.+)", output)
+        self.assertEqual(commands, ["chapter_01-01 scheduling-02", "scheduling-02"])
+        replay = self.run_quiz("--ids", *commands[-1].split(), answers="b\n")
+        self.assertIn("First round score: 1/1", replay)
+        self.assertNotIn("--ids", replay)
+
     def test_perfect_round(self):
         output = self.run_quiz("--ids", "chapter_01-01", answers="b\n")
         self.assertIn("First round score: 1/1", output)
