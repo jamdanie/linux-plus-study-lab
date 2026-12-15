@@ -24,6 +24,7 @@ Pick a chapter below to practice in your browser. Choose an answer before openin
 | [18. Report publish](../chapters/18-report-publish.md) | [Practice](#chapter-18) | `chapter_18` |
 | [19. Git handoff](../chapters/19-git-handoff.md) | [Practice](#chapter-19) | `chapter_19` |
 | [20. Backup triage](../chapters/20-backup-triage.md) | [Practice](#chapter-20) | `chapter_20` |
+| [21. Log rotation](../chapters/21-log-shift.md) | [Practice](#chapter-21) | `chapter_21` |
 
 ## Terminal quiz
 
@@ -1925,5 +1926,129 @@ Takeaway: Count the records as well as checking stream integrity.
 - C. A failed draft can be discarded while the previous report stays available.
 
 Takeaway: Publish only after checking the reader status.
+
+</details>
+
+## Chapter 21
+
+[Run the log shift](../chapters/21-log-shift.md) or use `python3 review/quiz.py --topic chapter_21` from the repository root.
+
+**A process keeps app.log open. Rotation renames it to app.log.1 and creates a new app.log. Where does the next write through the original descriptor land?**
+
+- A. The new app.log
+- B. The renamed app.log.1
+- C. Both files
+
+🧠 Think: Which file did the process open?
+
+<details><summary>Show answer</summary>
+
+**B. The renamed app.log.1**
+
+- A. Opening the replacement requires another lookup.
+- B. The open reference follows the original file across the rename.
+- C. One ordinary write through this descriptor has one destination.
+
+📦 Key Idea: Renaming a file leaves existing descriptors attached to it.
+
+</details>
+
+**Which Linux observation identifies the file behind descriptor 3 in the current Bash shell?**
+
+- A. The tail of app.log
+- B. The shell’s working directory
+- C. The target of /proc/$$/fd/3
+
+🧠 Think: Which observation belongs to the running process?
+
+<details><summary>Show answer</summary>
+
+**C. The target of /proc/$$/fd/3**
+
+- A. The tail shows recent text regardless of its writer.
+- B. The working directory gives context for relative paths.
+- C. The descriptor link identifies the open target.
+
+📦 Key Idea: Inspect the process that owns the writer.
+
+</details>
+
+**Which pair from stat -L can identify the same live file across two paths?**
+
+- A. Device number and inode number
+- B. Filename and line count
+- C. Size and owner
+
+🧠 Think: An inode number is local to a filesystem.
+
+<details><summary>Show answer</summary>
+
+**A. Device number and inode number**
+
+- A. The device identifies the filesystem and the inode identifies its record.
+- B. Different files can share both values in separate directories.
+- C. Many unrelated files have equal size and ownership.
+
+📦 Key Idea: Follow the descriptor link before comparing identities.
+
+</details>
+
+**A shell descriptor points to app.log but has read-only access. The ready line must survive. Which Bash command repairs it for append?**
+
+- A. exec 3>app.log
+- B. exec 3>>app.log
+- C. exec 3<app.log
+
+🧠 Think: Which redirection keeps existing bytes?
+
+<details><summary>Show answer</summary>
+
+**B. exec 3>>app.log**
+
+- A. A single output redirect truncates the log.
+- B. Append mode opens for writing at the end.
+- C. Input redirection leaves the descriptor read-only.
+
+📦 Key Idea: Check the open mode as well as the path.
+
+</details>
+
+**An operator appended a test by filename. What best demonstrates that the collector itself recovered?**
+
+- A. A current collector event through its reopened descriptor in the active log
+- B. The active filename exists
+- C. The collector has a process ID
+
+🧠 Think: Who produced the evidence?
+
+<details><summary>Show answer</summary>
+
+**A. A current collector event through its reopened descriptor in the active log**
+
+- A. This tests the writer and destination together.
+- B. A replacement path can exist while the old file is open.
+- C. A running process can still write to an archive.
+
+📦 Key Idea: Verify the real output path with a fresh event.
+
+</details>
+
+**A file has no remaining directory names. A process can still read it through an open descriptor. What explains this?**
+
+- A. The filename was automatically recreated
+- B. Every deletion creates a backup
+- C. The open reference keeps the file available
+
+🧠 Think: Which reference still exists?
+
+<details><summary>Show answer</summary>
+
+**C. The open reference keeps the file available**
+
+- A. The application can read without recreating a name.
+- B. Removing a directory entry creates no backup.
+- C. The open file persists until its last open reference closes.
+
+📦 Key Idea: An empty listing alone cannot prove that storage has been released.
 
 </details>
