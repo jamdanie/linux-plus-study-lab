@@ -50,3 +50,7 @@ A writer reports “No space left on device,” but df -h shows free space. Ask 
 ## Investigate a report missing after replacement
 
 The filesystem still has room, but a report vanished immediately after a collector was replaced. A capacity reading alone won't tell you whether the application is looking at its old data. Compare the old and new volume names, then their destinations. Try the [six-point replacement ticket](../games/container-shift.md) before checking the answers.
+
+## A missing file can still occupy storage
+
+[Read an unlinked log through an open descriptor](../labs/log-unlinked.md). This is one possible explanation for a gap between filesystem usage and the files you can see. To connect that explanation to an incident, identify an open deleted file on the affected filesystem and check its size.

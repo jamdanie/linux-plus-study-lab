@@ -51,3 +51,7 @@ If the same error appears twice with an unrelated event in between, a straight c
 ## Read events from the same run
 
 A success message can belong to a different job. In the [collector timeline](../games/service-failure.md), first cover the source column and read only the last event. Now uncover the source and timestamp. Does the apparent recovery still hold? In a live journal, filter by unit and boot before comparing events. [Try the journal lab](../labs/unit-journal.md).
+
+## When a search misses the newest event
+
+[Compare a direct append with a collector write](../labs/log-name.md). Search both the active log and the archive for the fresh event. If only the operator’s test reached the current file, trace the writer in [Chapter 21](21-log-shift.md).

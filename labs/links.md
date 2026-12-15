@@ -41,3 +41,7 @@ In the directory from this lab, run `ls -li renamed hard-copy shortcut`. Match t
 ## Count distinct inode numbers
 
 In the original lab directory, run `stat -c '%i' hard-copy renamed | sort -u | wc -l`. Predict the result from the link count you saw earlier. Both names refer to one file on the same filesystem, so the answer is 1. An inode number is unique only within its filesystem. Include the device ID with `stat -c '%d:%i'` when comparing across mounts.
+
+## What stays attached when a name changes?
+
+A hard link adds a directory entry. A process can also hold a file open after the last entry disappears. [Read a deleted sample](log-unlinked.md) and then [compare two readers sharing one offset](log-offset.md).

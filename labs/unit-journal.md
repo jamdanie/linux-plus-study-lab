@@ -16,3 +16,7 @@ The first command gives a state snapshot. The second limits journal entries to t
 ## What started this service?
 
 For scheduled work, open [the timer inspection lab](timer-inspection.md). Match LAST in the timer listing to the service journal time before attributing an error to that run.
+
+## Check where a running service writes
+
+For services configured to write directly to files, compare a new event with the expected log after rotation. [Trace an open file in the practice shell](../chapters/21-log-shift.md). A service that writes exclusively to the system journal uses a different logging path.
