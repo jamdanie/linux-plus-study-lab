@@ -89,3 +89,7 @@ Run the [terminal quiz](../review/README.md#terminal-quiz) from the repo root. P
 ## Recover a rack export
 
 [Play backup triage](../chapters/20-backup-triage.md). Earn one point each for keeping the original files, choosing an intact stream, selecting the approved version and restoring the right bytes. Replay R12 after R07. [Practice the decision in a browser](../visual/backup-decision.md).
+
+## Follow the log writer
+
+[Start Log Shift](../chapters/21-log-shift.md). West keeps writing to a renamed file. East reopens the correct path with the wrong access mode. Earn four points per round by preserving both earlier records, restoring append access and delivering one verification event. [Trace the paths visually](../visual/log-writer.md).

@@ -25,6 +25,8 @@ Use your browser’s Find command for a tool, symptom or term. Read the linked c
 | Git, HEAD, index, working tree, git restore --staged, MM | [Prepare a rack change](chapters/19-git-handoff.md) · [Compare three snapshots](visual/git-snapshots.md) |
 | .gitignore, git rm --cached, stash, commit history | [Ignored logs](labs/git-ignore.md) · [Pause a draft](labs/git-stash.md) · [Audit a commit](labs/git-commit.md) |
 | gzip -t, zcat, unexpected end of file, stale copy | [Recover an intact export](chapters/20-backup-triage.md) |
+| logrotate, stale log, /proc, file descriptor, append | [Repair a log writer](chapters/21-log-shift.md) · [Trace both files](visual/log-writer.md) |
+| deleted log, unlink, shared offset, BASHPID | [Read after deletion](labs/log-unlinked.md) · [Compare reader positions](labs/log-offset.md) |
 | zgrep, duplicate rows, gzip members | [Match a port exactly](labs/zgrep-records.md) · [Count repeated records](labs/gzip-members.md) |
 
 [Browse games](games/README.md) · [Review cards](review/README.md) · [Exam objectives](objectives.md)

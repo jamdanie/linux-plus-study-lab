@@ -121,3 +121,7 @@ For XK0-006 objective 4.4, [stage one approved change](chapters/19-git-handoff.m
 ## Compressed backup recovery
 
 For XK0-006 objective 1.6, [test and read gzip streams](chapters/20-backup-triage.md), [search with zgrep](labs/zgrep-records.md) and [inspect duplicate records](labs/gzip-members.md). Explain why a readable export can fail the business requirement. [Review the six decisions](review/README.md#chapter-20).
+
+## Logging and rotation
+
+For XK0-006 objective 3.1, [inspect a service journal](labs/unit-journal.md) and [diagnose a writer after rotation](chapters/21-log-shift.md). The ticket models rename-and-create rotation in a temporary directory. Configuring a system logrotate policy is a separate skill. [Review the logging decisions](review/README.md#chapter-21).
