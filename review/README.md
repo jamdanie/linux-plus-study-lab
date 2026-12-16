@@ -1,5 +1,7 @@
 # Chapter review cards
 
+**New to Bash?** [Try six First Shift questions](#first-shift) on hidden files, spaces in names and the difference between an error and an alert about one.
+
 Pick a chapter below to practice in your browser. Choose an answer before opening the explanation. For a scored round, use the [terminal quiz](#terminal-quiz). [Return to the study guide](../README.md).
 
 | Lesson | Browser cards | Quiz and Anki tag |
@@ -2050,5 +2052,129 @@ Takeaway: Publish only after checking the reader status.
 - C. The open file persists until its last open reference closes.
 
 📦 Key Idea: An empty listing alone cannot prove that storage has been released.
+
+</details>
+
+## First Shift
+
+[Play the ticket](../games/first-shift/README.md) or run `python3 review/quiz.py --topic first_shift` in the repository root.
+
+**You’re in the practice room. A plain ls shows two folders. Which command will also show the hidden .ticket file?**
+
+- A. ls -A
+- B. pwd
+- C. cat ticket
+
+🧠 Think: A dot at the start of a name matters.
+
+<details><summary>Show answer</summary>
+
+**A. ls -A**
+
+- A. The listing includes dotfiles other than . and ..
+- B. This prints your current location.
+- C. The missing dot names a different file.
+
+📦 Key Idea: Use ls -A when a directory looks incomplete.
+
+</details>
+
+**From the game room, which command reads the backup log inside Day Shift?**
+
+- A. cat Day Shift/backup.log
+- B. cat 'Day Shift/backup.log'
+- C. cd 'Day Shift/backup.log'
+
+🧠 Think: How many path arguments will Bash pass?
+
+<details><summary>Show answer</summary>
+
+**B. cat 'Day Shift/backup.log'**
+
+- A. The space divides the path into two arguments.
+- B. The quotes keep the full path together.
+- C. The target is a file. cd needs a directory.
+
+📦 Key Idea: Quote paths that contain spaces.
+
+</details>
+
+**A log contains ERROR drive missing and INFO ERROR alert sent. Which search selects only the first record?**
+
+- A. grep 'ERROR' backup.log
+- B. grep -n 'ERROR' backup.log
+- C. grep '^ERROR ' backup.log
+
+🧠 Think: Where must the label appear?
+
+<details><summary>Show answer</summary>
+
+**C. grep '^ERROR ' backup.log**
+
+- A. Both lines contain the word.
+- B. Line numbers leave both matches in place.
+- C. The caret anchors the label to the beginning of the line.
+
+📦 Key Idea: Search for the label in its expected position.
+
+</details>
+
+**A draft contains an extra alert. Which command replaces it with just the matching error records?**
+
+- A. grep '^ERROR ' backup.log &gt; handoff.txt
+- B. grep '^ERROR ' backup.log &gt;&gt; handoff.txt
+- C. grep -c '^ERROR ' backup.log &gt; handoff.txt
+
+🧠 Think: Do you want the old draft or the corrected lines?
+
+<details><summary>Show answer</summary>
+
+**A. grep '^ERROR ' backup.log &gt; handoff.txt**
+
+- A. The redirect writes the replacement text.
+- B. Appending leaves the mistake in place.
+- C. The count alone drops the messages.
+
+📦 Key Idea: Check the destination before replacing a draft.
+
+</details>
+
+**Two identical queue errors occur before the retry limit is reached. The ticket asks for every occurrence in order. What do you send?**
+
+- A. One copy of each distinct message
+- B. Both queue errors followed by the retry-limit line
+- C. An alphabetical frequency table
+
+🧠 Think: Does the reader need a timeline or a summary?
+
+<details><summary>Show answer</summary>
+
+**B. Both queue errors followed by the retry-limit line**
+
+- A. Removing repeats loses an event.
+- B. This preserves all three events and their order.
+- C. The totals are useful but sorting loses chronology.
+
+📦 Key Idea: Keep the original sequence for an incident timeline.
+
+</details>
+
+**The last log line says INFO retry queued. What can you tell your teammate?**
+
+- A. The backup recovered
+- B. The retry failed
+- C. A retry was queued and its outcome still needs checking
+
+🧠 Think: Which event did you actually observe?
+
+<details><summary>Show answer</summary>
+
+**C. A retry was queued and its outcome still needs checking**
+
+- A. A successful completion has yet to be shown.
+- B. There is no failure result for that retry either.
+- C. The line records scheduling. Look for the later result of the same job.
+
+📦 Key Idea: Tie your conclusion to the last confirmed event.
 
 </details>
