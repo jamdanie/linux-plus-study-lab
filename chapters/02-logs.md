@@ -1,10 +1,12 @@
 # 2. Find the error inside a log
 
-A teammate asks for the errors from a backup run. You remember the files end in `.log`, but a filename alone won't tell you what failed. Use `find` to identify files by properties such as their names. Use `grep` to select lines by their contents. Both commands can print filenames, which is one reason they're easy to mix up.
+The note from Chapter 1 said to check the backup log. Now someone wants the errors in a message they can read on a phone. Sending the whole log would make them do the search all over again.
 
-## Lab: build a two-line incident report
+You remember two things. The filename ends in `.log`, and the lines you need begin with `ERROR`. Use `find` for the first clue and `grep` for the second. You can start here even if you skipped Chapter 1.
 
-Create a small set of sample logs. Each quoted argument to `printf` becomes one line because the format ends in `\n`.
+## Which file should you open?
+
+Create two short logs in a fresh folder. Each quoted argument to `printf` becomes one line because the format ends in `\n`.
 
 ```bash
 lab=$(mktemp -d)
@@ -17,6 +19,10 @@ find logs -type f -name '*.log'
 
 Expect two paths, in either order. `-type f` selects regular files. Quoting `'*.log'` passes the pattern to `find` so the shell doesn't expand it first.
 
+## What belongs in the message?
+
+Before you run the next block, count the lines you’d send. Would you include the line that says the job started?
+
 ```bash
 grep -n '^ERROR ' logs/backup.log
 grep '^ERROR ' logs/backup.log > incident.txt
@@ -24,7 +30,14 @@ cat incident.txt
 wc -l < incident.txt
 ```
 
-The first command should show matches on lines 2 and 3. The caret anchors the match to the start of the line. The second command leaves line numbers out of the report so the reader gets the original messages. The last command reads the file through standard input and prints the number of lines: 2.
+Your teammate should receive just these two lines.
+
+```text
+ERROR destination missing
+ERROR copy skipped
+```
+
+The first command shows where you found them, on lines 2 and 3. The caret anchors the match to the start of the line. The second command leaves line numbers out of the report so the reader gets the original messages. The last command reads the file through standard input and prints the number of lines: 2.
 
 **What if you only need a count?** A pipe (`|`) sends the output of one command to the next command. Try `grep '^ERROR ' logs/backup.log | wc -l`. A redirect (`>`) sends output to a file. Choose the pipe for a quick count and the redirect when a teammate needs a report to read later.
 
@@ -41,6 +54,10 @@ grep -c '^ERROR ' logs/backup.log
 The results should be 4 and 2. The double arrow appends. A single arrow would replace the earlier evidence.
 
 </details>
+
+## Can you spot the false alarm?
+
+[Take the first shift](../games/first-shift/README.md). This time two logs share a name, and an informational message mentions an error. You get a score and a hint after each attempt.
 
 [Previous: terminal basics](01-terminal.md) · [Review cards](../review/README.md#chapter-2) · [Next: investigate storage](03-storage.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_02`
 
