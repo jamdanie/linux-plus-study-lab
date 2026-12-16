@@ -1,10 +1,14 @@
 # 3. Investigate a storage ticket
 
-**Practice ticket:** A teammate found a large file in the backups folder and thinks the filesystem is full. Check both parts of that report. How much space is available on the filesystem, and which practice directory accounts for most of the data?
+A teammate points at the biggest file in the backups folder. “There’s our problem. The disk’s full.”
+
+Maybe. If that folder holds 4 MiB and you’ve got 20 GiB free, deleting it won’t explain why a 100 MiB backup failed. Before touching anything, get two numbers. How much room is left, and how much of it did the backups use?
 
 A **filesystem** organizes files and tracks space. Its **mount point** is the directory where you can enter it. Several directories can share the same filesystem. Giving a directory to `df` selects the filesystem containing it. Giving that directory to `du` selects the files underneath it to measure.
 
-## Lab: follow the numbers
+## Would you delete the backup?
+
+Make one small report and a much larger backup. Guess which output will change if you move the backup into the reports folder.
 
 ```bash
 lab=$(mktemp -d)
@@ -26,6 +30,17 @@ du -sh backups reports
 ```
 
 The two paths refer to the same filesystem and have the same filesystem-wide availability here. Their directory totals can differ. A large file in one directory is evidence about that directory. To decide whether space is running low, use the actual available space and the workload's needs.
+
+## Put your guess to the test
+
+```bash
+mv backups/sample.bin reports/
+du -sh backups reports
+df -h .
+mv reports/sample.bin backups/
+```
+
+The larger total moves to reports. Both folders share a filesystem, so moving the file between them frees no file data. Other activity on the machine can still shift the available space a little. The last line puts the sample back.
 
 **Try it without the steps.** Which command would you use to answer “How much space does the backups directory use?” Which output would you attach if someone asked whether there was space for another 100 MiB backup?
 
