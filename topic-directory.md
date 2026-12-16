@@ -1,5 +1,7 @@
 # Find a chapter by keyword
 
+Can’t remember the name of the command? [Choose by what you’re trying to do](choose.md) or [try a command with sample files](commands.md). If a search found too many errors, [practice filtering a shift log](games/first-shift/README.md).
+
 Use your browser’s Find command for a tool, symptom or term. Read the linked chapter for the first exercise.
 
 | Search terms | Chapter |

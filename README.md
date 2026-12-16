@@ -1,6 +1,14 @@
 # Linux+ study lab
 
-New to Linux? [Open a terminal](setup.md) and [find a missing file](chapters/01-terminal.md). If you already know the command or symptom, [look it up by keyword](topic-directory.md).
+Imagine you’ve just taken over a shift. Someone left you a note, the backup failed, and you’re staring at a blinking cursor. What do you type first?
+
+**Start here if you’ve never used Linux.** [Open a terminal](setup.md), then [find the missing note](chapters/01-terminal.md). When you’re ready, [play First Shift](games/first-shift/README.md). You’ll track down the right log and decide which lines your teammate needs.
+
+Keep these open while you practice.
+
+- [I know what I want to do. Which command should I use?](choose.md)
+- [Show me the commands with examples I can type.](commands.md)
+- [I remember a word from the exam. Find the chapter.](topic-directory.md)
 
 | Time | Pick a starting point |
 | --- | --- |

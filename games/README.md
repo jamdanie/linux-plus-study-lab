@@ -1,4 +1,10 @@
-# Play a storage shift
+# Linux practice games
+
+**First time playing?** [Start with First Shift](first-shift/README.md). One terminal, two folders and a hidden note. The day round walks you through a misleading alert. The night round lets you try again with a different problem.
+
+[Pick a command](../choose.md) · [Study the examples](../commands.md) · [Play six questions in your browser](../review/README.md#first-shift)
+
+## Play a storage shift
 
 A host reports “No space left on device,” but its disk still has room. Earn one point for each finding: the host, the mount point, and the device. Each prompt allows two tries. Open two terminals in the same Linux environment. The game uses Python 3 and creates small text reports in a temporary directory.
 

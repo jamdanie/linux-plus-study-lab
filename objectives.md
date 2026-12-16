@@ -125,3 +125,7 @@ For XK0-006 objective 1.6, [test and read gzip streams](chapters/20-backup-triag
 ## Logging and rotation
 
 For XK0-006 objective 3.1, [inspect a service journal](labs/unit-journal.md) and [diagnose a writer after rotation](chapters/21-log-shift.md). The ticket models rename-and-create rotation in a temporary directory. Configuring a system logrotate policy is a separate skill. [Review the logging decisions](review/README.md#chapter-21).
+
+## First Shift for beginners
+
+[Build an incident report](games/first-shift/README.md) to practice parts of 2.1 (paths and file searches) and 1.5 (shell utilities and redirection). Keep the two matching lines from day shift and explain why the third match was misleading. [Review the decisions](review/README.md#first-shift).
