@@ -1,12 +1,10 @@
 # 1. Find your way around the terminal
 
-A **terminal** is the window where you type. The **shell** is the program that reads what you enter. In these labs the shell is Bash. When you type `ls -a .`, the command is `ls`, the option `-a` includes hidden names, and the argument `.` tells it which directory to list.
+Your teammate left a note in a folder called notes. You open the folder, try to read the note and Linux says it can’t find it. You were looking right at it a second ago.
 
-Your **working directory** is where the shell starts looking when you give it a relative path. A path beginning with `/` is **absolute** and starts at the root of the filesystem. A path like `notes/handoff.txt` is **relative** and starts wherever you are. That difference matters when a file existed a minute ago and now the shell says it can't find it.
+Let’s make that happen on purpose. [Open a terminal](../setup.md), the window where you type commands. Bash is the **shell**, the program that reads them. Type one line at a time and press Enter. If the prompt comes straight back, keep going. Several of these commands say nothing when they work.
 
-## Lab: recover a missing handoff note
-
-Create a fresh practice directory. `mktemp -d` creates a directory with a unique name. The first line saves its path in a shell variable called `lab`. The quotes keep its value together as one argument.
+## Leave yourself a note
 
 ```bash
 lab=$(mktemp -d)
@@ -17,17 +15,25 @@ pwd
 ls notes
 ```
 
-You should see your practice path followed by `handoff.txt`. The `>` sent the text into that file. It creates the file or replaces its contents, so use it only on the practice file here.
+You should see a path ending in a random folder name, then `handoff.txt`. Your folder name will differ from everyone else’s. That’s what `mktemp -d` does. We saved the path in a variable called `lab` so you can get back with `cd "$lab"`.
 
-Move one level deeper and try the original relative path again.
+What did you just do? `mkdir` made the folder. `printf` wrote the message and `>` sent it into a file. A single `>` replaces existing contents, so stick to this practice file. The last two lines answer questions you’ll ask a lot.
+
+- `pwd` means “Where am I?” It prints your **working directory**, the folder Bash is using right now.
+- `ls notes` means “What’s in there?” Looking inside a folder leaves you where you are.
+
+## Make the note disappear
+
+First read it from here. Then change directories with `cd`. What do you think the last line will print?
 
 ```bash
+cat notes/handoff.txt
 cd notes
 pwd
 cat notes/handoff.txt
 ```
 
-Expect “No such file or directory.” From here, that command looks for a second directory named `notes` inside the first. Check what is actually here, then read the file two ways.
+The first read works. The last one says **No such file or directory**. Look at the end of the path that `pwd` printed. You’re already in notes. Bash is looking for another notes folder inside it.
 
 ```bash
 ls
@@ -35,9 +41,11 @@ cat handoff.txt
 cat "$lab/notes/handoff.txt"
 ```
 
-Both reads should print the same handoff. The first uses the current directory. The second uses the full path saved earlier. In a support ticket, the output of `pwd` would explain why the original command failed.
+Both reads print the same message. A **relative path** starts where you stand. From inside notes, the filename is enough. An **absolute path** starts at the filesystem root, written `/`. On a typical Ubuntu setup, the saved path expands to something like `/tmp/tmp.XYZ/notes/handoff.txt`.
 
-**Try it without the steps.** Move to the parent directory and read the handoff using a relative path. Which part of the path did you have to add back?
+## Your turn
+
+Move to the parent directory and read the handoff using a relative path. Which part of the path did you have to add back?
 
 <details><summary>Check your answer</summary>
 
@@ -45,4 +53,4 @@ Use `cd ..`, then `cat notes/handoff.txt`. Two dots mean the parent directory. U
 
 </details>
 
-[Review cards](../review/README.md#chapter-1) · [Next: search a log](02-logs.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_01`
+[Command sheet](../commands.md) · [Review cards](../review/README.md#chapter-1) · [Next: search a log](02-logs.md) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_01`
