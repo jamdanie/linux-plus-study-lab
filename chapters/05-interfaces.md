@@ -1,6 +1,8 @@
 # 5. Follow a cable to a Linux interface
 
-Picture a server with an Ethernet cable running from its network adapter to port 7 on a switch. On the server, Linux might call the adapter's interface `enp1s0`. On the switch, the jack might be labeled “7.” Those labels belong to opposite ends of the cable. To document the connection, record both.
+You’re holding one end of a cable. The technician at the switch asks, “Which port are you on?” You check the server and see `enp1s0`. They’re looking at a row of numbered jacks. Now what?
+
+For this practice ticket, the cable runs from the server’s `enp1s0` to switch port 7. Write down both labels. Linux can tell you whether its end sees a link. To confirm the number 7, follow the cable or check the switch-side record.
 
 | Term | Where you encounter it | What it tells you |
 | --- | --- | --- |

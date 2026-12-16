@@ -1,6 +1,8 @@
 # 4. Watch a process start and finish
 
-When you type a command and the prompt comes back, how do you tell whether the program finished or is still working? A **process** is a running instance of a program. The shell can run it in the **background**, which leaves your prompt available. A **PID** is the number Linux assigns to the process. A **job number** is how this particular shell keeps track of the work it started.
+You start a two-minute timer. A second later Bash is ready for another command. Did the timer quit? Start a second, shorter timer and see if you can catch one still running after the other finishes.
+
+Each running copy of a program is a **process**. Linux gives it a **process ID (PID)**. Bash also gives a background job a number in brackets. The bracketed number is handy in that shell. The PID is what you’ll look for in the process list.
 
 ## Lab: follow one timer
 
