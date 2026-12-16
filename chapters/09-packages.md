@@ -1,6 +1,8 @@
 # Chapter 9. Where did this command come from?
 
-A rack technician wants to add a monitoring tool to an Ubuntu VM. Before changing the VM, answer two questions. Which package supplies a tool already on the system? Which other packages would the new tool bring in?
+A teammate wants the same diagnostic tool you used yesterday. You know the command, but the installer wants a package name. Are they the same? Sometimes. You can ask Ubuntu instead of guessing.
+
+First, find the package that supplied a command you already have. Then preview what the package manager would install for a new tool.
 
 | Term | Meaning | Use it when |
 | --- | --- | --- |

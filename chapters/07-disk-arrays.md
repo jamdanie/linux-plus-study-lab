@@ -1,6 +1,8 @@
 # Chapter 7. The report opens, but one drive is missing
 
-A practice ticket says a two-drive mirror lost a member. The inventory report still opens. Can you close the ticket? You have evidence that a read worked. To find out how many working copies remain, you need the array status.
+The ticket says a drive failed. You open the inventory and every row is still there. That’s exactly what you’d hope a mirror would do.
+
+Before you close the ticket, try answering a harder question. If one more drive failed right now, which copy would you read?
 
 RAID stands for *redundant array of independent disks*. A member is one device participating in the array. Linux software RAID can combine those devices into a logical block device such as `/dev/md0`. A filesystem can live on that device. The mount point is the directory where you access its files.
 

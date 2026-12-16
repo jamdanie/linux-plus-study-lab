@@ -1,6 +1,8 @@
 # Chapter 8. The server is slow. Is it out of RAM?
 
-A technician sees 180 MiB free on an 8 GiB machine and asks for another memory module. Before ordering one, ask how much memory Linux estimates it can make available to new work. Linux uses spare RAM to cache files. Some of that space can be reclaimed when an application needs it.
+A technician sees 180 MiB free on an 8 GiB machine and asks for more RAM. You’ve got time to check one more number before they place the order. Which one?
+
+Look for **available** memory. Linux uses spare memory to cache files and can reclaim some of it when an application needs room. The free column alone can make a healthy machine look short on memory.
 
 | Term | What it tells you | When to use it |
 | --- | --- | --- |

@@ -1,6 +1,8 @@
 # Chapter 6. When should the rack report run?
 
-It’s Monday at 09:20. You expected a new rack inventory at 09:15. Before changing the script, check two things. What time did the schedule call for? What did the job actually write?
+It’s Monday at 09:20. The rack report was due five minutes ago. You’re about to run the job by hand when someone asks, “What if it already ran?”
+
+Good question. A second run could leave you with two inventory entries. Read the schedule first, then look for the record that the 09:15 run should have written.
 
 | Term | When it fits | What to check |
 | --- | --- | --- |
