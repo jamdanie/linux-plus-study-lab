@@ -1,5 +1,12 @@
 # Open a Linux terminal
 
+If you’ve never seen a command prompt before, look for the blinking cursor. Type the contents of one line and press Enter. Leave out any prompt you see before the cursor. When you get a fresh prompt, the shell is ready for another command.
+
+**Two ways to start**
+
+- [Try the examples without downloading the guide](commands.md) once you have Bash open.
+- [Get the study files](#run-the-quiz) for the scored games and quiz.
+
 Want to try one lab without installing software? [Open a free browser terminal](practice.md).
 
 **Already using Ubuntu?** Open Terminal and type `bash`. You can start Chapter 1. These first labs use ordinary Linux commands and temporary practice files. Keep the same terminal open for the whole chapter so its variables stay available.
@@ -44,3 +51,7 @@ python3 review/quiz.py --topic chapter_01 --count 1
 ```
 
 Expect one question about paths. Type one letter and press Enter. To finish after a miss, press Enter at the retry prompt. Run the same command again for a fresh round. The quiz reads the local deck and needs no account or package installation. [Select another topic](review/README.md#terminal-quiz).
+
+## Launch your first game
+
+From the directory where the quiz worked, [open the First Shift instructions](games/first-shift/README.md) next to your terminal. Begin with the first block. A path starting with /tmp and two shift folders mean the game is ready. If Bash says it can’t find shift.py, run `pwd` and `ls games/first-shift` from your checkout. You should see the script beside README.md.

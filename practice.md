@@ -121,3 +121,7 @@ Open the [Ubuntu playground](https://killercoda.com/playgrounds/scenario/ubuntu)
 ## Verify a rack change
 
 [Find one invisible byte](labs/invisible-byte.md) in the Ubuntu playground, then [pair a cable drawing or Steam observation with a checksum test](visual/checksum-handoff.md).
+
+## A first round with no download
+
+In a fresh Ubuntu terminal, [work through the command sheet](commands.md) down to the first grep example. Before you try it, count how many lines mention ERROR and how many begin with it. If you got two different numbers, you’ve found the trick in [First Shift](games/first-shift/README.md). For a phone-only round, [answer the six questions](review/README.md#first-shift).
