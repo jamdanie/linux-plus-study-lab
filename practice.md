@@ -1,5 +1,7 @@
 # Where to practice
 
+**Playing [Locked note](games/locked-note/README.md)?** Run `id -u` first. A zero means you’re root and may skip the very check you want to see. Use your regular Ubuntu or WSL account for this one. If you only have a root shell, [predict the outcomes](visual/locked-note.md) and [score six decisions](review/README.md#locked-note) in your browser.
+
 **For a first session, open the free Ubuntu playground.** Your commands run on a temporary Linux machine in the browser. Its free session lasts up to one hour and is then deleted. Copy any notes you want to keep before it expires. [Launch Killercoda Ubuntu](https://killercoda.com/playgrounds/scenario/ubuntu) · [Session rules](https://killercoda.com/faq/)
 
 Try this in that terminal. The first listing should be empty. The second should show the words you wrote. Run the first line again whenever you want a fresh practice directory.

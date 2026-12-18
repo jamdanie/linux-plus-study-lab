@@ -1,5 +1,7 @@
 # Linux practice games
 
+**Got ten minutes?** [Find out why the rack note won’t open](locked-note/README.md). Three rounds, four points each. If you can read the message but score 3/4, check what else you just gave yourself permission to do. Use a regular Linux account.
+
 **First time playing?** [Start with First Shift](first-shift/README.md). One terminal, two folders and a hidden note. The day round walks you through a misleading alert. The night round lets you try again with a different problem.
 
 [Pick a command](../choose.md) · [Study the examples](../commands.md) · [Play six questions in your browser](../review/README.md#first-shift)
