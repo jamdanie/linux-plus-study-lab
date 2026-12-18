@@ -48,3 +48,20 @@ A process reports “Permission denied” creating a file. The next ticket says 
 ## Why does the next report have different permissions?
 
 After changing an existing note with chmod, [try the three-note experiment](mask-scope.md). It compares the mode of a new file with the mode of a file opened for append under the same mask.
+
+## What changes when the same number belongs to a folder?
+
+Try this inside the practice directory from earlier, as a regular user.
+
+```bash
+box=$(mktemp -d)
+printf 'spare cable\n' > "$box/label"
+chmod 400 "$box/label" "$box"
+ls -1U --color=never "$box"
+cat "$box/label"
+chmod u+x "$box"
+cat "$box/label"
+chmod 700 "$box" && rm -f "$box/label" && rmdir "$box"
+```
+
+You see label, then a permission error, then spare cable. Only the directory changed between reads. Why would adding execute to the label itself have missed the problem? [Play the reverse case](../games/locked-note/README.md#switch-seats) after setting up the ticket.
