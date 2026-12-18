@@ -14,3 +14,11 @@ Read octal digits left to right as owner, group and others. Within each digit, r
 [Predict the bits](../visual/mask-board.md) · [Watch the shell create files](../labs/mask-scope.md) · [Play the handoff tickets](../games/mask-shift.md) · [Linux umask manual](https://man7.org/linux/man-pages/man2/umask.2.html)
 
 [Review Chapter 14](../review/README.md#creation-mask-review) · [Terminal quiz](../review/README.md#terminal-quiz) `--topic chapter_14`
+
+## The note is 400. So why can’t I read it?
+
+Imagine your teammate checks the file for you. You own it. The first digit says you can read it. You try again and get the same error. Both observations can be true.
+
+Say the path out loud, one piece at a time. “Go through rack. Open note.” Linux can stop at either step. Changing your creation mask won’t help with either existing object.
+
+[Try the failure yourself](../games/locked-note/README.md). When you finish, explain how knowing the filename can let you read a message you can’t find by browsing.

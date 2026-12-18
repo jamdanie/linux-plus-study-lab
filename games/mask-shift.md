@@ -15,3 +15,7 @@ Score one point for the answer and one for the observation that supports it.
 </details>
 
 Assume no additional ACLs or special privileges. [Test the first two ideas](../labs/mask-scope.md).
+
+## Play ticket three from the terminal
+
+[Take the owner’s version](locked-note/README.md). You can reproduce the directory check without creating a second account. Watch the first digit in this version. In the teammate scenario above, check which class applies separately for the directory and the file.
