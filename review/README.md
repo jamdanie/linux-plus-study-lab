@@ -1,5 +1,7 @@
 # Chapter review cards
 
+[Can you see a file and still be locked out? Try six permission questions.](#locked-note)
+
 **New to Bash?** [Try six First Shift questions](#first-shift) on hidden files, spaces in names and the difference between an error and an alert about one.
 
 Pick a chapter below to practice in your browser. Choose an answer before opening the explanation. For a scored round, use the [terminal quiz](#terminal-quiz). [Return to the study guide](../README.md).
@@ -2176,5 +2178,165 @@ Takeaway: Publish only after checking the reader status.
 - C. The line records scheduling. Look for the later result of the same job.
 
 📦 Key Idea: Tie your conclusion to the last confirmed event.
+
+</details>
+
+## Locked note
+
+[Play the live ticket](../games/locked-note/README.md) or run `python3 review/quiz.py --topic locked_note --count 6` from the repository root. Assume an ordinary account with no extra privileges or ACLs.
+
+You own rack and its note. A plain listing shows note, but cat fails. Rack is 400 and note is 400. What is missing?
+
+A. Owner execute on note
+
+B. Owner search on rack
+
+C. Owner write on rack
+
+🧠 Think: Which object does Linux have to cross first?
+
+<details><summary>Check your answer</summary>
+
+B. Owner search on rack
+
+⚡ Why:
+
+A. Executing a file would try to run it. Reading text needs file read.
+
+B. Directory search lets Linux follow the name to the file.
+
+C. Directory write is for changing entries. It won’t let you cross the directory by itself.
+
+📦 Key Idea: Check the path before changing the file.
+
+</details>
+
+You own rack at mode 100 and rack/note at 400. Both have ordinary mode bits. Which request works?
+
+A. Read rack/note by its exact path
+
+B. List the names in rack
+
+C. Create rack/new
+
+🧠 Think: Do you already know the name?
+
+<details><summary>Check your answer</summary>
+
+A. Read rack/note by its exact path
+
+⚡ Why:
+
+A. Search on rack plus read on note is enough here.
+
+B. Listing requires directory read.
+
+C. Creating a name also requires directory write.
+
+📦 Key Idea: Knowing a filename and discovering one are different operations.
+
+</details>
+
+The owner can now read the message. Rack is 700 and note is 400. How do you keep listing and search while removing the ability to change entries?
+
+A. chmod u-w rack/note
+
+B. chmod u-x rack
+
+C. chmod u-w rack
+
+🧠 Think: Where are the names stored?
+
+<details><summary>Check your answer</summary>
+
+C. chmod u-w rack
+
+⚡ Why:
+
+A. The note already lacks write. Its folder controls changes to names.
+
+B. This prevents traversal and leaves write set.
+
+C. Removing directory write leaves owner read and search, mode 500.
+
+📦 Key Idea: Verify every permission the ticket asks you to limit.
+
+</details>
+
+You own rack at 500. You can inspect rack/note with stat, but the file is mode 000. What lets only you read it?
+
+A. chmod u+r rack/note
+
+B. chmod u+r rack
+
+C. umask 077
+
+🧠 Think: Which check succeeded already?
+
+<details><summary>Check your answer</summary>
+
+A. chmod u+r rack/note
+
+⚡ Why:
+
+A. This gives owner read on the existing file.
+
+B. The folder already permits listing and traversal.
+
+C. A mask affects creation. The note already exists.
+
+📦 Key Idea: Seeing metadata and reading contents require different checks.
+
+</details>
+
+From the parent folder, which command shows the permissions of rack itself without listing its contents?
+
+A. ls -l rack
+
+B. ls -ld rack
+
+C. cat rack/note
+
+🧠 Think: Which flag treats the directory as the item to inspect?
+
+<details><summary>Check your answer</summary>
+
+B. ls -ld rack
+
+⚡ Why:
+
+A. This asks for details of the entries inside rack.
+
+B. The d flag selects the directory itself and l shows the long format.
+
+C. This attempts to read the note and prints no mode.
+
+📦 Key Idea: Use ls -ld to inspect a directory along the path.
+
+</details>
+
+You own a directory at mode 400. Which symbolic change produces 500 while leaving group and others untouched?
+
+A. chmod g+x rack
+
+B. chmod u+w rack
+
+C. chmod u+x rack
+
+🧠 Think: Which digit changes by one?
+
+<details><summary>Check your answer</summary>
+
+C. chmod u+x rack
+
+⚡ Why:
+
+A. Group search changes the middle digit, producing 410.
+
+B. Owner write adds two here, producing 600.
+
+C. Owner search adds the missing one to the first digit.
+
+📦 Key Idea: Read the owner, group and others digits separately.
 
 </details>
