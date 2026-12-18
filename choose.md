@@ -32,3 +32,15 @@ If the folder has a space, quote the whole path. If you’re already inside Day 
 | A backup looks suspicious | Is it a gzip export? | [Test the stream](chapters/20-backup-triage.md). | [Compare against an approved digest](chapters/17-checksum.md) if one is available. |
 
 [Try the missing note](chapters/01-terminal.md) · [Play First Shift](games/first-shift/README.md)
+
+## I found the name but can’t open it
+
+Start in a [Locked note round](games/locked-note/README.md). Replace rack and note with your own names only for inspection.
+
+| Ask yourself | Yes | No |
+| --- | --- | --- |
+| Does `id -un` match the owner in `ls -ld rack`? | Read the owner’s first three bits. | Compare `id -Gn` with the directory group before choosing group or others. |
+| Does that class have x on rack? | Inspect `stat -c '%U %G %A' rack/note`. | Path lookup can stop here. Record the directory mode. |
+| Does the applicable class have r on the note? | If access still fails, record the exact error and check for additional restrictions such as ACLs. | You found a file read restriction. Check the ticket before changing it. |
+
+Choose the class again for each object. The note can have a different owner from its folder.

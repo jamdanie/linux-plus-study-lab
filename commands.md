@@ -130,3 +130,21 @@ grep --help | head -n 3
 Type `cd "$room"` to return to the practice folder. Record its exact path with `pwd` before leaving. You can remove that temporary folder later with your file manager.
 
 [Play First Shift](games/first-shift/README.md) · [Find another topic](topic-directory.md)
+
+## A filename appears but the file won’t open
+
+Use these inside [the cable ticket](games/locked-note/README.md). These commands only inspect the path.
+
+```bash
+id -un
+ls -ld rack
+stat -c '%A %a %n' rack
+namei -l rack/note
+```
+
+- `id -un` prints the current effective username. Look for that name in the owner column of the next line.
+- `ls -ld` shows the folder itself. Drop the d and you’ll ask about the items inside it.
+- `stat` prints the symbolic mode, numeric mode and name in that order. In the list round, look for `dr-------- 400 rack`.
+- `namei -l` from util-linux walks the path one component at a time. Look for the last directory it could describe before the error. If namei is unavailable, inspect each parent with `ls -ld`.
+
+Repeat after your repair. Which extra line can namei show now?
