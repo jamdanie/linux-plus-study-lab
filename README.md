@@ -18,6 +18,8 @@ Keep these open while you practice.
 
 ## Table of contents
 
+**Why can I see the file but still get “Permission denied”?** [Take the cable ticket](games/locked-note/README.md). In one round you can list a folder but can’t open the note. In the next you can open the note but can’t list the folder. Try both before looking at the [diagram](visual/locked-note.md).
+
 [Games](games/README.md) · [Beginner chapters](#read-the-book) · [Exam objective tracker](objectives.md) · [Chapter flashcards](review/README.md) · [Restore challenge](review/restore-ticket.md)
 
 | XK0-006 domain | Jump directly to a topic |

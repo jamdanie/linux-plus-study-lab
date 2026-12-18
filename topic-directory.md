@@ -6,6 +6,7 @@ Use your browser’s Find command for a tool, symptom or term. Read the linked c
 
 | Search terms | Chapter |
 | --- | --- |
+| Permission denied, directory search, traversal, ls -ld, chmod u+x | [I can see the note but can’t open it](games/locked-note/README.md) · [Follow the permission checks](visual/locked-note.md) |
 | absolute path, working directory, pwd | [Find your way around the terminal](chapters/01-terminal.md) |
 | log, grep, filtering | [Find the error inside a log](chapters/02-logs.md) |
 | filesystem, df, du | [Investigate a storage ticket](chapters/03-storage.md) |
